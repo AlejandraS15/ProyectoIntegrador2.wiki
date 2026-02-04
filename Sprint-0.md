@@ -1,8 +1,15 @@
 # Product Definition
-
-The project aims to develop a web platform for a dental clinic, allowing users to explore services, learn about the specialists, view testimonials, and access visual references of the clinic.  
+ 
 The application focuses on usability, clear information presentation, and a modern, friendly interface for patients.
+The product consists of the development of a website for the prestigious dental clinic DENTAL EXPERTOS, designed to strengthen its digital presence and facilitate communication with current and potential patients.
 
+The website will have an informative and commercial focus, presenting the clinic's identity, its facilities, the team of specialists, and the different dental procedures it offers in a clear and attractive way. To this end, representative images of the company, photographs of the professional staff, and detailed descriptions of each service will be used.
+
+Additionally, the website will feature a direct redirection functionality to WhatsApp, allowing users to schedule appointments quickly and easily, improving the patient experience and optimizing the process of contacting the clinic.
+
+The design and structure of the product will be based on the mockups defined below, ensuring an intuitive, modern interface that is aligned with the professional image of dentistry, with the aim of generating trust, credibility, and a user-friendly browsing experience.
+
+The project aims to develop a web platform for a dental clinic, allowing users to explore services, learn about the specialists, view testimonials, and access visual references of the clinic. 
 ---
 
 # Architecture Design
