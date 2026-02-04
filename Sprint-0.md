@@ -9,7 +9,8 @@ Additionally, the website will feature a direct redirection functionality to Wha
 
 The design and structure of the product will be based on the mockups defined below, ensuring an intuitive, modern interface that is aligned with the professional image of dentistry, with the aim of generating trust, credibility, and a user-friendly browsing experience.
 
-The project aims to develop a web platform for a dental clinic, allowing users to explore services, learn about the specialists, view testimonials, and access visual references of the clinic. 
+The project aims to develop a web platform for a dental clinic, allowing users to explore services, learn about the specialists, view testimonials, and access visual references of the clinic.
+ 
 ---
 
 # Architecture Design
