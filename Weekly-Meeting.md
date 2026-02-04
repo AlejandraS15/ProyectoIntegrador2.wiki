@@ -2,13 +2,13 @@
 ## **Alejandra Suarez Sepulveda**
 
 ### **What work did you complete last week?**
-- 
+- Last week, we discussed and explored different ideas for the project we wanted to develop. We also defined the type of project and finalized the members of the team.
 
 ### **Are you facing any problem or issues?**
-- 
+- At the moment, I am not facing any problems or issues.
 
 ### **What have you planned for this week?**
-- 
+- This week, we had a team meeting and planned to complete Sprint 0. My responsibilities include organizing the project wiki and defining the product.
 
 ---
 ## **Luciana Hoyos**
