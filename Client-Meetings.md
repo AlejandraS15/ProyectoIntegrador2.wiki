@@ -1,4 +1,4 @@
-# Reunión 1
-## Acuerdos con el cliente
+# Meeting 1
+## Customer agreements
 
-## Evidencias de las ceremonias
+## Evidence of the ceremonies
