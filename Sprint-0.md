@@ -1,10 +1,10 @@
-# Definición del Producto
+# Product Definition
 
 
 
-# Diseño de la Arquitectura
+# Architecture Design
 
 
 
-# Mockups de las Interfaces de la aplicación
+# Application Interface Mockups
 
