@@ -143,6 +143,376 @@ Informative website presenting dental services, specialists, and contact informa
 # 3 User Story Mapping and Product Backlog
 ## 3.1 Story Mapping
 ## 3.2 Backlog
+## 🔵 ÉPICA 1 — Identidad y Presentación Corporativa
+
+> **Objetivo:** Comunicar quiénes somos y generar confianza desde el primer contacto.
+> **Fase:** 1 — MVP
+
+---
+
+### US-001 — Hero Section
+
+**Historia de usuario**
+> Como visitante nuevo, quiero ver una sección principal impactante al entrar al sitio, para entender de inmediato qué es Dental Expertos y qué me ofrece.
+
+**Criterios de aceptación**
+- [ ] El hero muestra el nombre de la clínica, un tagline y un CTA visible de "Agendar cita"
+- [ ] El CTA redirige directamente a WhatsApp con mensaje predefinido
+- [ ] La sección es completamente responsive (móvil, tablet, desktop)
+- [ ] La imagen de fondo o ilustración es de alta calidad y carga en menos de 3 segundos
+- [ ] El texto tiene contraste suficiente (WCAG AA mínimo)
+
+---
+
+### US-002 — Sección Nosotros
+
+**Historia de usuario**
+> Como paciente potencial, quiero conocer la historia y valores de la clínica, para evaluar si es un lugar confiable antes de agendar.
+
+**Criterios de aceptación**
+- [ ] Se muestra misión, visión y/o valores de la clínica
+- [ ] Incluye al menos un dato diferenciador (años de experiencia, número de pacientes, etc.)
+- [ ] El diseño es coherente con la identidad visual del sitio
+- [ ] La sección es legible en todos los dispositivos
+
+---
+
+### US-003 — Identidad Visual Consistente
+
+**Historia de usuario**
+> Como dueño de la clínica, quiero que todo el sitio refleje la identidad de marca de Dental Expertos, para proyectar profesionalismo y coherencia.
+
+**Criterios de aceptación**
+- [ ] El logo oficial aparece en header y footer
+- [ ] Los colores, tipografías y estilos son consistentes en todas las secciones
+- [ ] El favicon del sitio usa el logo oficial
+- [ ] No hay elementos visuales que contradigan la imagen odontológica profesional
+
+---
+
+### US-004 — Navbar de Navegación
+
+**Historia de usuario**
+> Como visitante, quiero un menú de navegación claro y accesible, para desplazarme fácilmente entre las secciones del sitio.
+
+**Criterios de aceptación**
+- [ ] El navbar es sticky (se mantiene visible al hacer scroll)
+- [ ] En móvil se muestra un menú hamburguesa funcional
+- [ ] Los links anclan suavemente a cada sección (smooth scroll)
+- [ ] El ítem activo se resalta visualmente
+- [ ] El logo en el navbar lleva al inicio de la página
+
+---
+
+## 🟢 ÉPICA 2 — Catálogo de Servicios Odontológicos
+
+> **Objetivo:** Informar claramente sobre todos los tratamientos disponibles.
+> **Fase:** 1 — MVP
+
+---
+
+### US-005 — Catálogo de Servicios
+
+**Historia de usuario**
+> Como paciente potencial, quiero ver todos los servicios dentales con su descripción y cómo contactar para cada uno, para saber si atienden mi necesidad y actuar de inmediato.
+
+**Criterios de aceptación**
+- [ ] Se muestran mínimo 6 servicios en formato de tarjetas (cards)
+- [ ] Cada tarjeta muestra: icono, nombre, descripción de 2-3 líneas y CTA a WhatsApp
+- [ ] El mensaje de WhatsApp de cada CTA menciona el servicio específico
+- [ ] El lenguaje es accesible (no excesivamente técnico)
+- [ ] El grid es responsive: 1 columna en móvil, 2 en tablet, 3 en desktop
+
+---
+
+### US-006 — Destacar Servicios Principales
+
+**Historia de usuario**
+> Como dueño de la clínica, quiero resaltar los servicios más demandados, para orientar al paciente hacia nuestros tratamientos estrella.
+
+**Criterios de aceptación**
+- [ ] Al menos 3 servicios pueden marcarse visualmente como "destacados" o "más solicitados"
+- [ ] Los servicios destacados tienen un tratamiento visual diferente (badge, borde, color)
+- [ ] El contenido destacado es editable desde los datos del proyecto sin tocar el template
+
+---
+
+## 🟣 ÉPICA 3 — Equipo Profesional
+
+> **Objetivo:** Humanizar la clínica y generar confianza a través del equipo.
+> **Fase:** 1 — MVP
+
+---
+
+### US-007 — Perfiles del Equipo con Credenciales
+
+**Historia de usuario**
+> Como paciente potencial, quiero conocer a los especialistas de la clínica junto con su formación académica, para sentir confianza antes de mi primera cita.
+
+**Criterios de aceptación**
+- [ ] Se muestra el perfil de cada especialista disponible
+- [ ] Cada perfil incluye: foto profesional, nombre completo, especialidad, credenciales y formación académica
+- [ ] Las fotos tienen tamaño y recorte uniforme
+- [ ] La información no tiene errores ortográficos ni datos incompletos visibles
+- [ ] La sección es responsive y se ve bien en móvil
+
+---
+
+## 🟡 ÉPICA 4 — Confianza y Prueba Social
+
+> **Objetivo:** Reducir la fricción de nuevos pacientes mediante testimonios reales.
+> **Fase:** 1 — MVP
+
+---
+
+### US-008 — Sección de Testimonios con Calificaciones
+
+**Historia de usuario**
+> Como visitante, quiero leer experiencias de otros pacientes con su calificación, para decidir con más confianza si agendo una cita.
+
+**Criterios de aceptación**
+- [ ] Se muestran mínimo 4 testimonios de pacientes
+- [ ] Cada testimonio incluye: nombre, foto o avatar, calificación en estrellas (1-5) y texto
+- [ ] Las estrellas se renderizan visualmente (no como texto)
+- [ ] Los testimonios están en un carousel funcional con Swiper
+- [ ] El carousel tiene navegación con flechas y/o dots
+- [ ] Es funcional en touch (swipe) en dispositivos móviles
+
+---
+
+## 🟠 ÉPICA 5 — Galería de Instalaciones
+
+> **Objetivo:** Mostrar el ambiente físico de la clínica para generar seguridad en el paciente.
+> **Fase:** 1 — MVP
+
+---
+
+### US-009 — Galería Fotográfica
+
+**Historia de usuario**
+> Como paciente potencial, quiero ver fotos de las instalaciones, para saber cómo es el lugar antes de visitarlo.
+
+**Criterios de aceptación**
+- [ ] La galería muestra mínimo 6 imágenes de las instalaciones
+- [ ] Las imágenes están optimizadas con Nuxt Image (formato WebP, lazy loading)
+- [ ] La galería tiene un layout atractivo (grid o carousel)
+- [ ] Las imágenes no distorsionan ni se pixelan en ningún dispositivo
+
+---
+
+### US-010 — Visualización Ampliada de Imágenes
+
+**Historia de usuario**
+> Como visitante, quiero poder ver las fotos en tamaño grande, para apreciar mejor los detalles de las instalaciones.
+
+**Criterios de aceptación**
+- [ ] Al hacer clic en una imagen se abre en un modal o lightbox
+- [ ] El modal permite cerrar con clic fuera o con botón X
+- [ ] La navegación entre imágenes dentro del modal funciona correctamente
+- [ ] El modal es accesible con teclado (Escape para cerrar)
+
+---
+
+## 🔴 ÉPICA 6 — Agendamiento vía WhatsApp
+
+> **Objetivo:** Convertir visitantes en pacientes con la menor fricción posible.
+> **Fase:** 1 — MVP
+
+---
+
+### US-011 — Botón Flotante de WhatsApp
+
+**Historia de usuario**
+> Como visitante en cualquier parte del sitio, quiero tener acceso rápido a WhatsApp, para agendar una cita sin tener que buscar el contacto.
+
+**Criterios de aceptación**
+- [ ] Existe un botón flotante de WhatsApp visible en todas las secciones
+- [ ] El botón abre WhatsApp con un mensaje predefinido: *"Hola, quiero agendar una cita en Dental Expertos"*
+- [ ] El botón no obstruye contenido importante en móvil
+- [ ] El botón tiene animación o indicador de "activo"
+
+---
+
+### US-012 — CTA de Agendamiento Contextual
+
+**Historia de usuario**
+> Como paciente interesado en un servicio específico, quiero agendar una cita relacionada a ese servicio desde la misma sección, para no tener que buscar cómo contactarlos.
+
+**Criterios de aceptación**
+- [ ] El mensaje de WhatsApp incluye el nombre del servicio de interés
+- [ ] Cada sección relevante (Hero, Servicios, Equipo) tiene al menos un CTA visible
+- [ ] Los CTAs son consistentes en diseño y comportamiento
+- [ ] Funcionan correctamente tanto en móvil (app WhatsApp) como en desktop (WhatsApp Web)
+
+---
+
+### US-013 — Información de Contacto Visible
+
+**Historia de usuario**
+> Como paciente, quiero encontrar fácilmente el número de teléfono, dirección y horarios de la clínica, para contactarlos o visitarlos sin complicaciones.
+
+**Criterios de aceptación**
+- [ ] El footer muestra: teléfono, dirección, horarios de atención y redes sociales
+- [ ] La dirección tiene un enlace a Google Maps
+- [ ] El teléfono es clickeable (`tel:` link) en móvil
+- [ ] La información es precisa y está actualizada
+
+---
+
+## ⚫ ÉPICA 7 — SEO, Performance y Accesibilidad
+
+> **Objetivo:** Que el sitio sea encontrado en Google, cargue rápido y sea usable por todos.
+> **Fase:** 1 — MVP
+
+---
+
+### US-014 — Optimización SEO Básica
+
+**Historia de usuario**
+> Como dueño de la clínica, quiero que el sitio aparezca en búsquedas de Google relacionadas con odontología en mi ciudad, para atraer pacientes orgánicamente.
+
+**Criterios de aceptación**
+- [ ] Cada página tiene title y meta description únicos y descriptivos
+- [ ] Las imágenes tienen atributo `alt` descriptivo
+- [ ] El sitio tiene `sitemap.xml` generado automáticamente
+- [ ] El archivo `robots.txt` está configurado correctamente
+- [ ] Las URLs son limpias y semánticas
+
+---
+
+### US-015 — Performance y Carga Rápida
+
+**Historia de usuario**
+> Como visitante, quiero que el sitio cargue rápidamente desde mi celular, para no abandonarlo por lentitud.
+
+**Criterios de aceptación**
+- [ ] El score de Lighthouse en Performance es ≥ 85
+- [ ] Las imágenes usan formato WebP y tienen lazy loading
+- [ ] No hay recursos bloqueantes del render en above-the-fold
+- [ ] El LCP (Largest Contentful Paint) es menor a 2.5 segundos
+
+---
+
+### US-016 — Diseño Responsive Completo
+
+**Historia de usuario**
+> Como paciente que navega desde su celular, quiero que el sitio se vea y funcione perfectamente en mi dispositivo, para tener una buena experiencia sin importar la pantalla.
+
+**Criterios de aceptación**
+- [ ] El sitio es completamente funcional en: 375px (iPhone SE), 768px (tablet) y 1280px (desktop)
+- [ ] No hay scroll horizontal en ningún breakpoint
+- [ ] Los textos son legibles sin hacer zoom
+- [ ] Los botones y elementos táctiles tienen mínimo 44×44px de área de toque
+
+---
+
+### US-017 — Analítica y Monitoreo
+
+**Historia de usuario**
+> Como dueño de la clínica, quiero saber cuántas personas visitan el sitio y qué secciones consultan más, para tomar decisiones sobre el contenido y los servicios destacados.
+
+**Criterios de aceptación**
+- [ ] Google Analytics 4 está configurado y recibiendo datos
+- [ ] Microsoft Clarity está activo con grabaciones de sesión habilitadas
+- [ ] Los eventos clave están trackeados: clic en WhatsApp, vista de servicios, vista de equipo
+- [ ] El script de analítica no impacta el score de performance por debajo de 85
+
+---
+
+## 🟤 ÉPICA 8 — Formulario de Contacto y Agendamiento
+
+> **Objetivo:** Ofrecer una alternativa estructurada a WhatsApp para solicitar citas.
+> **Fase:** 2
+
+---
+
+### US-018 — Formulario de Agendamiento de Cita
+
+**Historia de usuario**
+> Como paciente, quiero completar un formulario para solicitar una cita, para hacerlo de forma ordenada sin necesidad de abrir WhatsApp.
+
+**Criterios de aceptación**
+- [ ] El formulario incluye: nombre completo, teléfono, correo electrónico, servicio de interés, fecha preferida y mensaje opcional
+- [ ] Todos los campos obligatorios están claramente marcados
+- [ ] La validación se ejecuta en tiempo real con VeeValidate + Zod
+- [ ] El botón de envío se deshabilita mientras se procesa la solicitud
+- [ ] Al enviar exitosamente se muestra un mensaje de confirmación claro
+
+---
+
+### US-019 — Validación de Campos del Formulario
+
+**Historia de usuario**
+> Como visitante, quiero recibir mensajes de error claros si lleno mal el formulario, para corregirlo fácilmente sin frustraciones.
+
+**Criterios de aceptación**
+- [ ] Cada campo muestra su error específico debajo (no un mensaje genérico)
+- [ ] El email valida formato correcto en tiempo real
+- [ ] El teléfono acepta solo formato numérico válido
+- [ ] La fecha no permite seleccionar días pasados ni días no laborables
+- [ ] No se puede enviar el formulario con campos obligatorios vacíos
+
+---
+
+### US-020 — Sistema de Notificaciones por Email
+
+**Historia de usuario**
+> Como dueño de la clínica y como paciente, queremos recibir confirmación por email al momento de solicitar una cita, para que ambas partes estén informadas del proceso.
+
+**Criterios de aceptación**
+- [ ] La clínica recibe un email con todos los datos del paciente (nombre, servicio, fecha, contacto)
+- [ ] El paciente recibe un email de confirmación con el resumen de su solicitud y tiempo estimado de respuesta
+- [ ] Ambos emails se envían vía Resend
+- [ ] El diseño de los emails es coherente con la identidad visual de Dental Expertos
+- [ ] Si el envío falla, el sistema muestra un error amigable e invita a contactar por WhatsApp
+
+---
+
+### US-021 — Selección de Servicio en el Formulario
+
+**Historia de usuario**
+> Como paciente, quiero seleccionar el tratamiento de mi interés desde el formulario, para que la clínica sepa de antemano qué necesito.
+
+**Criterios de aceptación**
+- [ ] El campo de servicio es un dropdown con todos los servicios del catálogo
+- [ ] El dropdown se alimenta desde la misma fuente de datos que la sección de servicios
+- [ ] Si el paciente llega desde un CTA de servicio específico, ese servicio aparece preseleccionado
+- [ ] La opción "No sé / necesito orientación" está disponible
+
+---
+
+### US-022 — Protección Anti-Spam del Formulario
+
+**Historia de usuario**
+> Como dueño de la clínica, quiero que el formulario tenga protección básica contra bots, para no recibir solicitudes falsas.
+
+**Criterios de aceptación**
+- [ ] El formulario implementa honeypot o reCAPTCHA invisible
+- [ ] Las solicitudes sospechosas son rechazadas sin afectar la experiencia del usuario legítimo
+- [ ] El endpoint del formulario no es accesible públicamente sin validación
+
+---
+
+## 🤖 ÉPICA 9 — Asesor Virtual con Inteligencia Artificial
+
+> **Objetivo:** Resolver dudas frecuentes de pacientes de forma automática, 24/7.
+> **Fase:** 2
+
+---
+
+### US-023 — Chat Widget Visible en el Sitio
+
+**Historia de usuario**
+> Como visitante con dudas, quiero tener acceso a un asistente virtual en el sitio, para resolver mis preguntas sin tener que llamar o esperar respuesta.
+
+**Criterios de aceptación**
+- [ ] El widget del chat es visible como botón flotante en todas las páginas
+- [ ] Al hacer clic se abre una ventana de chat sin abandonar el sitio
+- [ ] El diseño del widget es coherente con la identidad visual de Dental Expertos
+- [ ] El widget no interfiere con el botón de WhatsApp ni con otros elementos flotantes
+- [ ] Es completamente funcional en móvil
+
+---
 ## 3.3 Sprint 1 Planning
 
 # 4 Architectural Design
