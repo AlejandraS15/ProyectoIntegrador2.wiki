@@ -77,14 +77,14 @@ Identify platforms and digital solutions that offer functionalities similar to t
 **Description:**  
 Doctoralia is a digital platform that allows patients to search for healthcare professionals, read reviews, view medical profiles, and book appointments online.
 
-#### Main Features
+**Main Features**
 
 - Search for specialists by city and specialty  
 - Professional profile with photo and academic information  
 - Review and rating system  
 - Online appointment booking  
 
-#### Differentiation Compared to Our Solution
+**Differentiation Compared to Our Solution**
 
 - Doctoralia is a multi-specialty platform, while our solution focuses exclusively on the DENTAL EXPERTOS clinic.  
 - Our platform strengthens the clinic’s own brand identity.  
@@ -101,7 +101,7 @@ Doctoralia is a digital platform that allows patients to search for healthcare p
 **Description:**  
 SimplyBook.me is an online appointment scheduling platform designed for service-based businesses, including dental clinics. It allows clinics to create a branded booking page, manage staff availability, and automate appointment confirmations and reminders via email or SMS.
 
-#### Main Features:
+**Main Features:**
 - 24/7 online appointment booking  
 - Customizable booking website with clinic branding  
 - Automated email and SMS reminders  
@@ -109,8 +109,7 @@ SimplyBook.me is an online appointment scheduling platform designed for service-
 - Pre-appointment intake forms  
 - Integration with external tools and payment systems  
 
-#### Differentiation Compared to Our Solution:
-
+**Differentiation Compared to Our Solution:**
 - SimplyBook.me is a third-party booking platform focused on full appointment management, while our solution is a dedicated website built exclusively for **DENTAL EXPERTOS**.
 - Our platform strengthens the clinic’s brand identity without relying on external scheduling systems.
 - Instead of complex booking systems, we prioritize fast and direct communication through WhatsApp.
@@ -125,14 +124,14 @@ SimplyBook.me is an online appointment scheduling platform designed for service-
 **Description:**  
 Informative website presenting dental services, specialists, and contact information.
 
-#### Main Features
+**Main Features**
 
 - Service information  
 - Specialist profiles  
 - Image gallery  
 - Contact form  
 
-#### Differentiation Compared to Our Solution
+**Differentiation Compared to Our Solution**
 
 - Our proposal prioritizes a modern and minimalist user experience.  
 - Direct WhatsApp integration through a floating button.  
