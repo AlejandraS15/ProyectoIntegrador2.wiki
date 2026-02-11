@@ -76,13 +76,19 @@
 ## **Alejandra Suarez Sepulveda**
 
 **What work did you complete last week?**
-- .
+- Last week, I helped define and distribute the team’s roles and responsibilities.
+- This week, I completed Sprint 0 along with my team.
+- I uploaded and organized the required documentation in the project wiki.
+- I finished my assigned tasks for this delivery.
+- I participated in the review meeting where we presented our progress to the Product Owner and the supervising professor.
 
 **Are you facing any problem or issues?**
-- .
+- At the moment, I am not facing any problems or issues.
 
 **What have you planned for this week?**
-- .
+- This week, I plan to start working on the next sprint.
+- I will begin contributing to the initial development phase of the website.
+- I will continue working on the implementation according to the defined requirements.
 
 
 ## **Luciana Hoyos**
