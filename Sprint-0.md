@@ -47,7 +47,6 @@ Suggested predefined message (bilingual)
 
 
 ## 1.7 Glossary of terms
-Glossary of terms
 - Appointment: scheduled meeting between the patient and the clinic for care or review.
 - Assessment: initial consultation where the patient's case is evaluated and an initial plan is defined.
 - Treatment: set of procedures necessary to address a dental condition or need.
@@ -63,35 +62,29 @@ Glossary of terms
 
 ---
 
-# 2 Architecture Design
+# 2 Determination of needs
+## 2.1 Functional Requirements
 
-The system follows a layered architecture that separates presentation, business logic, and data management.  
-This approach improves maintainability, scalability, and clarity of responsibilities within the application.
-
----
-
-
-# Competitive Analysis
+## 2.2 Competitive Analysis
 
 Identify platforms and digital solutions that offer functionalities similar to those contemplated in the **DENTAL EXPERTOS** project, in order to analyze the current market and define the differentiating factor of our proposal.
 
----
 
-## [Doctoralia](https://www.doctoralia.com.co)
+### 2.2.1 [Doctoralia](https://www.doctoralia.com.co)
 
 **Company:** Docplanner Group
 
 **Description:**  
 Doctoralia is a digital platform that allows patients to search for healthcare professionals, read reviews, view medical profiles, and book appointments online.
 
-### Main Features
+#### Main Features
 
 - Search for specialists by city and specialty  
 - Professional profile with photo and academic information  
 - Review and rating system  
 - Online appointment booking  
 
-### Differentiation Compared to Our Solution
+#### Differentiation Compared to Our Solution
 
 - Doctoralia is a multi-specialty platform, while our solution focuses exclusively on the DENTAL EXPERTOS clinic.  
 - Our platform strengthens the clinic’s own brand identity.  
@@ -100,8 +93,7 @@ Doctoralia is a digital platform that allows patients to search for healthcare p
 
 ---
 
-## [SimplyBook.me](https://simplybook.me)
- 
+### 2.2.2 [SimplyBook.me](https://simplybook.me)
 
 **Company:** SimplyBook.me  
 **Cost:** Free plan available; paid subscription plans with advanced features (pricing varies depending on selected plan).
@@ -109,7 +101,7 @@ Doctoralia is a digital platform that allows patients to search for healthcare p
 **Description:**  
 SimplyBook.me is an online appointment scheduling platform designed for service-based businesses, including dental clinics. It allows clinics to create a branded booking page, manage staff availability, and automate appointment confirmations and reminders via email or SMS.
 
-### Main Features:
+#### Main Features:
 - 24/7 online appointment booking  
 - Customizable booking website with clinic branding  
 - Automated email and SMS reminders  
@@ -117,7 +109,7 @@ SimplyBook.me is an online appointment scheduling platform designed for service-
 - Pre-appointment intake forms  
 - Integration with external tools and payment systems  
 
-### Differentiation Compared to Our Solution:
+#### Differentiation Compared to Our Solution:
 
 - SimplyBook.me is a third-party booking platform focused on full appointment management, while our solution is a dedicated website built exclusively for **DENTAL EXPERTOS**.
 - Our platform strengthens the clinic’s brand identity without relying on external scheduling systems.
@@ -126,22 +118,21 @@ SimplyBook.me is an online appointment scheduling platform designed for service-
 
 ---
 
-## [Example Local Dental Clinic](https://www.clinicadentalsonrie.com)
-
+### 2.2.3 [Example Local Dental Clinic](https://www.clinicadentalsonrie.com)
 
 **Company:** Independent private clinic
 
 **Description:**  
 Informative website presenting dental services, specialists, and contact information.
 
-### Main Features
+#### Main Features
 
 - Service information  
 - Specialist profiles  
 - Image gallery  
 - Contact form  
 
-### Differentiation Compared to Our Solution
+#### Differentiation Compared to Our Solution
 
 - Our proposal prioritizes a modern and minimalist user experience.  
 - Direct WhatsApp integration through a floating button.  
@@ -150,7 +141,12 @@ Informative website presenting dental services, specialists, and contact informa
 
 ---
 
-# Architecture Design
+# 3 User Story Mapping and Product Backlog
+## 3.1 Story Mapping
+## 3.2 Backlog
+## 3.3 Sprint 1 Planning
+
+# 4 Architectural Design
 
 The system follows a layered architecture that separates presentation, business logic, and data management.
 
@@ -158,48 +154,48 @@ This approach improves maintainability, scalability, and clarity of responsibili
 
 ---
 
-# 3 Application Interface Mockups
+# 5 Interface Design
 
 The following mockups represent the main screens of the application, ordered according to the user navigation flow.
 
 
 
-## 3.1 Home
+## 5.1 Home
 Main landing page where users are introduced to the clinic and can navigate to the main sections.
 
 ![Home Mockup](https://github.com/user-attachments/assets/9a19245c-f394-4ea7-99c6-20dd9b43e5ba)
 
 
 
-## 3.2 Services
+## 5.2 Services
 Section displaying the dental services offered, with clear descriptions and visual support.
 
 ![Services Mockup](https://github.com/user-attachments/assets/2d791eac-5649-4b6d-abfc-993017767961)
 
 
 
-## 3.3 Technology
+## 5.3 Technology
 Screen highlighting the technology and tools used by the clinic to provide high-quality treatments.
 
 ![Technology Mockup](https://github.com/user-attachments/assets/1dab44f0-399a-4bee-a846-3483da9c19f4)
 
 ---
 
-## 3.4 Specialist Team
+## 5.4 Specialist Team
 Page presenting the dental specialists, including their experience and areas of expertise.
 
 ![Specialist Team Mockup](https://github.com/user-attachments/assets/316f7863-90dd-4024-afef-df739132f65f)
 
 
 
-## 3.5 Testimonials
+## 5.5 Testimonials
 Section where patients can read reviews and testimonials about their experience with the clinic.
 
 ![Testimonials Mockup](https://github.com/user-attachments/assets/38522168-6d9b-460d-88fb-92897d57fae7)
 
 
 
-## 3.6 Gallery
+## 5.6 Gallery
 Visual gallery showcasing the clinic’s facilities, equipment, and environment.
 
 ![Gallery Mockup](https://github.com/user-attachments/assets/18f9805f-0552-435d-89b1-cf26a9f9bf1e)
