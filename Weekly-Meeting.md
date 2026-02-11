@@ -10,7 +10,7 @@
 **What have you planned for this week?**
 - This week, we had a team meeting and planned to complete Sprint 0. My responsibilities include organizing the project wiki and defining the product.
 
----
+
 ## **Luciana Hoyos**
 
 **What work did you complete last week?**
@@ -22,7 +22,7 @@
 **What have you planned for this week?**
 - .
 
----
+
 ## **Camilo Andres Alvarez**
 
 **What work did you complete last week?**
