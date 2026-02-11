@@ -571,3 +571,13 @@ Visual gallery showcasing the clinic’s facilities, equipment, and environment.
 ![Gallery Mockup](https://github.com/user-attachments/assets/18f9805f-0552-435d-89b1-cf26a9f9bf1e)
 
 ![Gallery Mockup - Additional View](https://github.com/user-attachments/assets/72efb732-e2e2-496a-90b4-9bec4c3e825b)
+
+
+
+# 6 Arquitecture
+##6.1 Arquitecture diagram
+
+the following diagram shows a high level arquitecture diagram where is possible to see all the tecnologies that are going to be used during the development of the project.
+
+
+![Uploading Image 11 feb 2026, 13_08_13.png…]()
