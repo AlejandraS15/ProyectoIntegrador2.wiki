@@ -580,4 +580,6 @@ Visual gallery showcasing the clinic’s facilities, equipment, and environment.
 the following diagram shows a high level arquitecture diagram where is possible to see all the tecnologies that are going to be used during the development of the project.
 
 
-![Uploading Image 11 feb 2026, 13_08_13.png…]()
+<img width="1536" height="1024" alt="Image 11 feb 2026, 13_08_13" src="https://github.com/user-attachments/assets/cef2f43a-d9a3-4d4a-8321-b07d57c39c40" />
+
+
