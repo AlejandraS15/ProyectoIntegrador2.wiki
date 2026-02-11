@@ -3,7 +3,7 @@
 
 ## Evidence of the ceremonies
 
-## Summary of the first meeting
+## Summary
 
 - Dental clinic with 10 years since founding.
 - High volume of foreign patients; strong social media presence.
