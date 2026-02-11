@@ -143,6 +143,7 @@ Informative website presenting dental services, specialists, and contact informa
 
 # 3 User Story Mapping and Product Backlog
 ## 3.1 Story Mapping
+[Enlace aquí](https://1drv.ms/x/c/ae97eb0ad4ad7e67/IQDCm-43NKrCSaLtc8uTJz_xAe5y6tQ2dZBjElZ1353TWU8?e=pDkyQj)
 ## 3.2 Backlog
 ## 🔵 ÉPICA 1 — Identidad y Presentación Corporativa
 
@@ -515,6 +516,7 @@ Informative website presenting dental services, specialists, and contact informa
 
 ---
 ## 3.3 Sprint 1 Planning
+[Enlace aquí](https://1drv.ms/x/c/ae97eb0ad4ad7e67/IQDCm-43NKrCSaLtc8uTJz_xAe5y6tQ2dZBjElZ1353TWU8?e=pDkyQj)
 
 # 4 Architectural Design
 
