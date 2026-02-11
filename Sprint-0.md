@@ -12,6 +12,7 @@ In the first version, the site will be primarily informational and will aim to g
 In the future, the project may evolve to incorporate features such as a guided chat within the site and/or an appointment scheduling module.
 
 ## 1.3 Project people and roles
+Table link: https://docs.google.com/spreadsheets/d/1RlNXxjCdx0irsYCwNzl1M1JntSopUaRpx3amD9k_Tv0/edit?usp=sharing
 
 ## 1.4 Target audience
 - Clients/patients looking for a reliable dental clinic.
