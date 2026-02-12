@@ -415,30 +415,6 @@ Table link: https://docs.google.com/spreadsheets/d/1RlNXxjCdx0irsYCwNzl1M1JntSop
 
 ---
 
-#### US-021 — Service Selection in the Form
-
-**User story**
-> As a patient, I want to select the treatment I'm interested in from the form, so that the clinic knows in advance what I need.
-
-**Acceptance criteria**
-- [ ] The service field is a dropdown with all services from the catalog
-- [ ] The dropdown is fed from the same data source as the services section
-- [ ] If the patient arrives from a service-specific CTA, that service is pre-selected
-- [ ] The option "I'm not sure / I need guidance" is available
-
----
-
-#### US-022 — Form Anti-Spam Protection
-
-**User story**
-> As the clinic owner, I want the form to have basic bot protection, so that I don't receive fake appointment requests.
-
-**Acceptance criteria**
-- [ ] The form implements a honeypot or invisible reCAPTCHA
-- [ ] Suspicious requests are rejected without affecting the legitimate user's experience
-- [ ] The form endpoint is not publicly accessible without validation
-
----
 
 ### 🤖 EPIC 9 — AI-Powered Virtual Assistant
 
@@ -447,7 +423,7 @@ Table link: https://docs.google.com/spreadsheets/d/1RlNXxjCdx0irsYCwNzl1M1JntSop
 
 ---
 
-#### US-023 — Chat Widget on the Site
+#### US-021 — Chat Widget on the Site
 
 **User story**
 > As a visitor with questions, I want access to a virtual assistant on the site, so that I can get answers without having to call or wait for a response.
@@ -541,7 +517,9 @@ Informative website presenting dental services, specialists, and contact informa
 
 ---
 
-## 3.2 Backlog
+## 3.2 Backlog  
+
+[Link here](https://github.com/users/AlejandraS15/projects/6)
 
 ---
 
