@@ -555,13 +555,230 @@ Informative website presenting dental services, specialists, and contact informa
 
 The system follows a layered architecture that separates presentation, business logic, and data management. This approach improves maintainability, scalability, and clarity of responsibilities within the application.
 
-## 4.1 Architecture Diagram
+## 4.1 Scope
+
+MVP Scope (first version)
+
+Objective: launch the informational website for the clinic and enable a guided WhatsApp booking flow with confirmation and internal record keeping.
+
+Includes:
+
+Public website: Home, “About Us,” services, promotions, location, business hours, contact.
+
+CTA “Book via WhatsApp” (button visible throughout the site).
+
+WhatsApp booking flow (semi-automated):
+
+- Collection of minimum required data: name, service, desired date/time, location/professional (if applicable).
+
+- Availability validation against the schedule.
+
+- Appointment confirmation + reminder (with option to reschedule/cancel).
+
+Internal dashboard (basic):
+
+- View appointments, status, patient details.
+
+- Create/edit/cancel appointments.
+
+- Block time slots (unavailable).
+
+Notifications: confirmation and reminder via WhatsApp.
+
+
+## 4.2 System Dimensions and Non-Functional Requirements
+
+Expected Dimensions (reasonable estimates)
+
+Web traffic: 20–200 visits/day (campaign-driven peaks).
+
+Bookings: 10–50/day.
+
+WhatsApp messages: 50–100/day (depending on the bot and reminders).
+
+Concurrency: low to medium (1–20 simultaneous web users; 1–5 admins in the dashboard).
+
+Non-Functional Requirements (priority)
+
+Performance
+
+- Public website: LCP < 2.5s on mobile (image optimization, CDN, SSR/SSG).
+
+- Admin panel: responses < 500ms for common operations.
+
+Availability
+
+- MVP target: 99.5% monthly uptime.
+
+- Critical components: API + DB + WhatsApp webhook.
+
+Security
+
+- Mandatory HTTPS, HSTS.
+
+- Authentication/Authorization for admin (secure JWT/cookies, simple RBAC).
+
+- OWASP protections: CSRF (if applicable), rate limiting, input validation, security headers.
+
+- Encryption at rest for the database (provider-managed).
+
+- Basic auditing (who created/canceled appointments).
+
+Privacy and Compliance
+
+- Data minimization: only necessary data for booking.
+
+- Defined retention policy (e.g., messages retained 6–12 months according to policy).
+
+- Consent for notifications/reminders.
+
+Scalability
+
+- Stateless API design + centralized database.
+
+- Isolate “WhatsApp messaging” as a module/service (to expand to other channels later).
+
+Observability
+
+- Structured logs, basic tracing.
+
+- Alerts for webhook failures and 5xx errors.
+
+Usability/Accessibility
+
+- Informational website following best practices (contrast, mobile navigation, SEO).
+
+- Clear, short booking flow with human fallback option.
+
+## 4.3 Domain modeling
+
+Main Entities
+
+Patient: name, phone number, consent, basic notes.
+
+Service: name, estimated duration, reference price, description.
+
+Professional/Dentist: name, specialty, schedule (if applicable).
+
+Availability / Schedule Block: available/unavailable time slots.
+
+Appointment (Booking): date/time, status (pending/confirmed/canceled/no-show), service, patient, channel (WhatsApp/Web), notes.
+
+WhatsApp Conversation: flow status, latest messages, correlation with patient/appointment.
+
+Admin User: roles (admin/receptionist).
+
+
+![WhatsApp Image 2026-02-11 at 12 05 58 AM](https://github.com/user-attachments/assets/b1b7543b-c686-4207-b2d8-1c3bde1910fa)
+
+
+## 4.4 Architecture Diagram
 
 The following diagram shows a high-level architecture diagram where it is possible to see all the technologies that are going to be used during the development of the project.
 
-<img width="1536" height="1024" alt="Image 11 feb 2026, 13_08_13" src="https://github.com/user-attachments/assets/cef2f43a-d9a3-4d4a-8321-b07d57c39c40" />
+
+## 🛠 Tech Stack
+
+| Category         | Technology / Tool          |
+|------------------|----------------------------|
+| Framework        | Nuxt 3 + Vue 3             |
+| Styling          | Tailwind CSS               |
+| Images           | Nuxt Image                 |
+| UI Components    | Headless UI                |
+| Carousel         | Swiper                     |
+| Icons            | Heroicons                  |
+| Utilities        | VueUse                     |
+| Database         | Supabase                   |
+| AI               | Claude API + Vercel AI SDK |
+| Email            | Resend                     |
+| WhatsApp         | URL Scheme                 |
+| Forms            | VeeValidate + Zod          |
+| Hosting          | Vercel                     |
+| Analytics        | GA4 + Clarity              |
+| Error Tracking   | Sentry                     |
+| Blog CMS         | Nuxt Content               |
+| Package Manager  | pnpm                       |
+| Editor           | Cursor                     |
+| Linting          | ESLint + Prettier          |
+
+
 
 ---
+
+## 🏗 Microservices Architecture
+
+```mermaid
+flowchart TB
+
+%% =======================
+%% CLIENT LAYER
+%% =======================
+subgraph Client Layer
+    User[👤 User<br/>Browser / Mobile]
+end
+
+%% =======================
+%% FRONTEND
+%% =======================
+subgraph Frontend (Vercel)
+    Frontend[🌐 Nuxt 3 (Vue 3)<br/>Tailwind + Headless UI<br/>SSR / SSG]
+end
+
+%% =======================
+%% API LAYER
+%% =======================
+subgraph API Layer
+    API[⚡ Server Routes / Edge Functions<br/>Stateless API]
+end
+
+%% =======================
+%% MICROSERVICES
+%% =======================
+subgraph Microservices
+    Booking[📅 Booking Service<br/>Appointments Logic]
+    WhatsApp[💬 WhatsApp Service<br/>Messaging Flow]
+    AI[🤖 AI Service<br/>Claude API]
+    Email[📧 Email Service<br/>Resend]
+    Auth[🔐 Auth Service<br/>Supabase Auth]
+end
+
+%% =======================
+%% DATA LAYER
+%% =======================
+subgraph Data Layer
+    DB[(🗄 Supabase PostgreSQL)]
+end
+
+%% =======================
+%% OBSERVABILITY
+%% =======================
+subgraph Observability
+    Analytics[📊 GA4 + Clarity]
+    Monitoring[🚨 Sentry]
+end
+
+%% =======================
+%% FLOW CONNECTIONS
+%% =======================
+User --> Frontend
+Frontend --> API
+
+API --> Booking
+API --> WhatsApp
+API --> AI
+API --> Email
+API --> Auth
+
+Booking --> DB
+Auth --> DB
+WhatsApp --> DB
+
+Frontend --> Analytics
+Frontend --> Monitoring
+API --> Monitoring
+```
+
+
 
 # 5. Interface Design
 
