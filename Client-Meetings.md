@@ -9,9 +9,9 @@
 
 ## Evidence of the ceremonies
 
-<img width="600" height="732" alt="image" src="https://github.com/user-attachments/assets/2a42751f-dcf9-4058-a9ff-f4bd2d0c7fd6" />
+<img width="600" height="400" alt="image" src="https://github.com/user-attachments/assets/2a42751f-dcf9-4058-a9ff-f4bd2d0c7fd6" />
 
-<img width="600" height="1600" alt="image" src="https://github.com/user-attachments/assets/3a80ae0c-5eec-411b-90a5-31c287d7e6f7" />
+<img width="600" height="400" alt="image" src="https://github.com/user-attachments/assets/3a80ae0c-5eec-411b-90a5-31c287d7e6f7" />
 
 
 ## Summary
