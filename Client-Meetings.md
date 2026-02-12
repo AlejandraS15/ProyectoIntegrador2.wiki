@@ -10,7 +10,7 @@
 ## Evidence of the ceremonies
 
 <p align="center">
-  <img src="https://github.com/user-attachments/assets/2a42751f-dcf9-4058-a9ff-f4bd2d0c7fd6" width="600" alt="Meeting photo 1" />
+  <img src="https://github.com/user-attachments/assets/2a42751f-dcf9-4058-a9ff-f4bd2d0c7fd6" width="800" alt="Meeting photo 1" />
 </p>
 
 
