@@ -674,7 +674,7 @@ Admin User: roles (admin/receptionist).
 
 ## 4.4 Architecture Diagram
 
-The following diagram shows a high-level architecture diagram where it is possible to see all the technologies that are going to be used during the development of the project.
+The following diagram shows a microservices architecture diagram where it is possible to see all the technologies that are going to be used during the development of the project.
 
 
 ## 🛠 Tech Stack
@@ -702,81 +702,55 @@ The following diagram shows a high-level architecture diagram where it is possib
 | Linting          | ESLint + Prettier          |
 
 
+                           ┌─────────────────────────┐
+                           │        👤 USER          │
+                           │   Browser / Mobile      │
+                           └─────────────┬───────────┘
+                                         │
+                                         ▼
+                     ┌──────────────────────────────────┐
+                     │        🌐 FRONTEND (Vercel)      │
+                     │  Nuxt 3 + Vue 3 (SSR/SSG)        │
+                     │  Tailwind + Headless UI          │
+                     └─────────────┬────────────────────┘
+                                   │
+                                   ▼
+                     ┌──────────────────────────────────┐
+                     │        ⚡ API LAYER               │
+                     │  Server Routes / Edge Functions  │
+                     │  Stateless                       │
+                     └───────┬───────────┬──────────────┘
+                             │           │
+        ─────────────────────┼───────────┼─────────────────────
+                             │           │
+                             ▼           ▼
+                 ┌────────────────┐  ┌────────────────┐
+                 │ 📅 Booking     │  │ 💬 WhatsApp    │
+                 │ Service        │  │ Service        │
+                 └───────┬────────┘  └───────┬────────┘
+                         │                   │
+                         └──────────┬────────┘
+                                    ▼
+                        ┌─────────────────────┐
+                        │ 🗄 Supabase DB      │
+                        │ PostgreSQL          │
+                        └─────────────────────┘
 
----
 
-## 🏗 Microservices Architecture
+     Additional Microservices:
+     ┌───────────────────────────────┐
+     │ 🤖 AI Service (Claude API)    │
+     │ 📧 Email Service (Resend)     │
+     │ 🔐 Auth Service (Supabase)    │
+     └───────────────────────────────┘
 
-```mermaid
-flowchart TB
 
-%% =======================
-%% CLIENT LAYER
-%% =======================
-subgraph Client Layer
-    User[👤 User<br/>Browser / Mobile]
-end
+     Observability:
+     ┌───────────────────────────────┐
+     │ 📊 GA4 + Clarity              │
+     │ 🚨 Sentry                     │
+     └───────────────────────────────┘
 
-%% =======================
-%% FRONTEND
-%% =======================
-subgraph Frontend (Vercel)
-    Frontend[🌐 Nuxt 3 (Vue 3)<br/>Tailwind + Headless UI<br/>SSR / SSG]
-end
-
-%% =======================
-%% API LAYER
-%% =======================
-subgraph API Layer
-    API[⚡ Server Routes / Edge Functions<br/>Stateless API]
-end
-
-%% =======================
-%% MICROSERVICES
-%% =======================
-subgraph Microservices
-    Booking[📅 Booking Service<br/>Appointments Logic]
-    WhatsApp[💬 WhatsApp Service<br/>Messaging Flow]
-    AI[🤖 AI Service<br/>Claude API]
-    Email[📧 Email Service<br/>Resend]
-    Auth[🔐 Auth Service<br/>Supabase Auth]
-end
-
-%% =======================
-%% DATA LAYER
-%% =======================
-subgraph Data Layer
-    DB[(🗄 Supabase PostgreSQL)]
-end
-
-%% =======================
-%% OBSERVABILITY
-%% =======================
-subgraph Observability
-    Analytics[📊 GA4 + Clarity]
-    Monitoring[🚨 Sentry]
-end
-
-%% =======================
-%% FLOW CONNECTIONS
-%% =======================
-User --> Frontend
-Frontend --> API
-
-API --> Booking
-API --> WhatsApp
-API --> AI
-API --> Email
-API --> Auth
-
-Booking --> DB
-Auth --> DB
-WhatsApp --> DB
-
-Frontend --> Analytics
-Frontend --> Monitoring
-API --> Monitoring
-```
 
 
 
