@@ -13,6 +13,10 @@
   <img src="https://github.com/user-attachments/assets/2a42751f-dcf9-4058-a9ff-f4bd2d0c7fd6" width="800" alt="Meeting photo 1" />
 </p>
 
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/3a80ae0c-5eec-411b-90a5-31c287d7e6f7" width="420" alt="Meeting photo 2" />
+</p>
+
 
 
 ## Summary
