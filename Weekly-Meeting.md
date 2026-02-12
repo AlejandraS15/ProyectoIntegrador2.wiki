@@ -23,28 +23,28 @@
 - .
 
 
-## **Camilo Andres Alvarez**
-
-**What work did you complete last week?**
-- .
-
-**Are you facing any problem or issues?**
-- .
-
-**What have you planned for this week?**
-- .
-
-
-## **Camilo Arbelaez**
+## **Camilo Andres Melo**
 
 **What work did you complete last week?**
 - Last week, we discussed and explored different ideas for the project we wanted to develop. We also defined the type of project and finalized the members of the team.
 
 **Are you facing any problem or issues?**
-- Nothing to report
+- Nothing to report.
 
 **What have you planned for this week?**
-- Finish assigned task for sprint 0
+- Finish assigned task for sprint 0.
+
+
+## **Camilo Arbelaez**
+
+**What work did you complete last week?**
+- .
+
+**Are you facing any problem or issues?**
+- .
+
+**What have you planned for this week?**
+- .
 
 
 ## **Samuel Lopez Gomez**
