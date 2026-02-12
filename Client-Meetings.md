@@ -1,11 +1,17 @@
 # Meeting 1
 ## Customer agreements
 
+- The clinic agrees that an official website will increase trust for foreign patients.
+- The initial version of the website will be informational and will redirect users to WhatsApp to schedule appointments.
+- The clinic agrees to share branding assets (logos) for the website.
+- In the next meeting, the team will present an initial mockup.
+- Payment will be discussed after delivery and will depend on workload; the clinic will pay only if satisfied with the final result.
+
 ## Evidence of the ceremonies
 
-<img width="1600" height="732" alt="image" src="https://github.com/user-attachments/assets/2a42751f-dcf9-4058-a9ff-f4bd2d0c7fd6" />
+<img width="600" height="732" alt="image" src="https://github.com/user-attachments/assets/2a42751f-dcf9-4058-a9ff-f4bd2d0c7fd6" />
 
-<img width="1132" height="1600" alt="image" src="https://github.com/user-attachments/assets/3a80ae0c-5eec-411b-90a5-31c287d7e6f7" />
+<img width="600" height="1600" alt="image" src="https://github.com/user-attachments/assets/3a80ae0c-5eec-411b-90a5-31c287d7e6f7" />
 
 
 ## Summary
