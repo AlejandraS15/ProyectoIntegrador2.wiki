@@ -47,16 +47,25 @@
 - .
 
 
-## **Samuel Lopez Gomez**
+## Samuel Lopez Gomez
 
-**What work did you complete last week?**
-- .
+### What work did you complete last week?
 
-**Are you facing any problem or issues?**
-- .
+- Contacted the dental clinic and established direct communication with the clinic manager and head doctor, Yenny.
+- Coordinated and scheduled multiple meetings to understand the project requirements and expectations.
+- Maintained continuous communication with the client to ensure alignment between the team and project goals.
 
-**What have you planned for this week?**
-- .
+### Are you facing any problem or issues?
+
+- No major issues at the moment.
+- Currently waiting for additional materials from the client (logos and branding elements) to continue with the visual design phase.
+
+### What have you planned for this week?
+
+- Attend the upcoming meeting with the client.
+- Gather detailed functional and non-functional requirements.
+- Begin structuring the initial proposal and wireframes/mockups.
+- Continue maintaining active communication with the client to ensure steady progress.
 
 
 ## **Juan Gonzalo De Los Rios**
