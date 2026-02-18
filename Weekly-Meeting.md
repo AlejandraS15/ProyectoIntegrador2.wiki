@@ -103,10 +103,10 @@
 ## **Luciana Hoyos**
 
 **What work did you complete last week?**
-- .
+- I completed my tasks for Sprint 0, where I carried out the story mapping and related planning.
 
 **Are you facing any problem or issues?**
-- .
+- Nothing to report.
 
 **What have you planned for this week?**
 - .
