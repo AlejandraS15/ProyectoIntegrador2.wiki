@@ -20,7 +20,7 @@
 - Nothing to report.
 
 **What have you planned for this week?**
-- I completed my tasks for Sprint 0, where I carried out the story mapping and related planning.
+- I will complete my tasks for Sprint 0, I have to carry out the story mapping and related planning.
 
 
 ## **Camilo Andres Melo**
@@ -109,7 +109,7 @@
 - Nothing to report.
 
 **What have you planned for this week?**
-- .
+- I will review the details of my part of the deliverable 0 and participate in the client meeting to present our Sprint 0 progress.
 
 
 ## **Camilo Andres Alvarez**
