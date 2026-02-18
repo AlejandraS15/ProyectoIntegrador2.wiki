@@ -14,13 +14,13 @@
 ## **Luciana Hoyos**
 
 **What work did you complete last week?**
-- .
+- Last week, we discussed and explored different ideas for the project we wanted to develop. We also defined the type of project and finalized the members of the team.
 
 **Are you facing any problem or issues?**
-- .
+- Nothing to report.
 
 **What have you planned for this week?**
-- .
+- I completed my tasks for Sprint 0, where I carried out the story mapping and related planning.
 
 
 ## **Camilo Andres Melo**
