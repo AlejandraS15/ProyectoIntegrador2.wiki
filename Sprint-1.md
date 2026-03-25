@@ -291,6 +291,25 @@ The photo gallery section is validated to ensure it displays at least 6 images o
 
 Since this section has not been implemented yet, none of the acceptance criteria can be verified.
 
+#### Expanded Image View
+
+US-010 — Expanded Image View
+
+User story
+
+As a visitor, I want to view photos in full size, so that I can better appreciate the details of the facilities.
+
+Acceptance criteria
+
+* Clicking on an image opens it in a modal or lightbox
+* The modal can be closed by clicking outside or using the X button
+* Navigation between images inside the modal works correctly
+* The modal is keyboard accessible (Escape to close)
+
+It is validated that images can be opened in a full-size view using a modal or lightbox, with options for navigation and closing.
+
+This functionality is not currently implemented on the site.
+
 ### 4.6 EPIC 6
 
 #### Contextual Booking CTA
@@ -310,3 +329,41 @@ Acceptance criteria
 <img width="1317" height="924" alt="image" src="https://github.com/user-attachments/assets/1d1178aa-2f16-4268-a12d-6ec7fe9260e8" />
 It is validated that visible contact buttons are present in key sections and allow users to easily start a WhatsApp conversation.
 The site meets these criteria, as CTAs are present, consistent in design, and enable easy contact from different sections.
+
+#### Floating WhatsApp Button
+
+US-011 — Floating WhatsApp Button
+
+User story
+
+As a visitor anywhere on the site, I want quick access to WhatsApp, so that I can book an appointment without having to search for the contact.
+
+Acceptance criteria
+
+* A floating WhatsApp button is visible across all sections
+* The button opens WhatsApp with a predefined message: "Hi, I'd like to book an appointment at Dental Expertos"
+* The button does not obstruct important content on mobile
+* The button has an animation or "active" indicator
+
+<img width="1524" height="924" alt="image" src="https://github.com/user-attachments/assets/d36a0db2-1c02-46c5-a3b7-9b005be8bef5" />
+It is validated that a floating WhatsApp button is visible across the site, allowing users to quickly contact the clinic with a predefined message.
+
+Based on the code, this functionality is implemented: the button is present, accessible across sections, and enables quick contact. However, animation or visual activity indicators cannot be fully confirmed from code alone.
+
+#### Visible Contact Information
+
+US-013 — Visible Contact Information
+
+User story
+
+As a patient, I want to easily find the clinic's phone number, address and hours, so that I can contact them or visit without any complications.
+
+Acceptance criteria
+
+* The footer displays: phone number, address, business hours and social media links
+* The address has a link to Google Maps
+* The phone number is clickable (tel: link) on mobile
+* The information is accurate and up to date
+
+<img width="1219" height="928" alt="image" src="https://github.com/user-attachments/assets/01c47d5b-c5db-40a2-a84e-1b329f93adf1" />
+
