@@ -87,7 +87,7 @@ This product addresses the need for a modern, reliable, and accessible digital p
 
 ---
 
-### 4.2 Value Proposition
+### 3.2 Value Proposition
 
 The value proposition of the project focuses on providing a web platform optimized for attracting international patients, offering a clear, reliable, and user-friendly digital experience.
 
@@ -102,3 +102,170 @@ The value proposition of the project focuses on providing a web platform optimiz
 In this sense, the solution not only informs but also acts as a customer acquisition channel, improving the clinic’s visibility and facilitating patient decision-making.
 
 ---
+
+## 4. Test Cases
+
+### 4.1 EPIC 1 
+
+#### Hero Section
+US-001 — Hero Section
+
+User story
+
+As a new visitor, I want to see an impactful hero section when I land on the site, so that I immediately understand what Dental Expertos is and what it offers me.
+
+Acceptance criteria
+
+* The hero displays the clinic name, a tagline, and a visible "Book appointment" CTA
+* The CTA redirects to WhatsApp with a predefined message
+* The section is fully responsive (mobile, tablet, desktop)
+* The background image or illustration is high quality and loads in under 3 seconds
+* Text meets sufficient contrast ratio (WCAG AA minimum)
+
+<img width="1919" height="929" alt="image" src="https://github.com/user-attachments/assets/53ab7948-8fd1-4a6f-8423-9e4b1a40429f" />
+
+The hero section works properly and serves its purpose
+
+#### About Us Section
+
+US-002 — About Us Section
+
+User story
+
+As a potential patient, I want to learn about the clinic's history and values, so that I can evaluate whether it is a trustworthy place before booking.
+
+Acceptance criteria
+
+* The section displays the clinic's mission, vision and/or values
+* Includes at least one differentiating fact (years of experience, number of patients, etc.)
+* The design is consistent with the site's visual identity
+* The section is readable on all devices
+
+<img width="1919" height="930" alt="image" src="https://github.com/user-attachments/assets/c196c38d-6b71-4fed-b7ad-7e26167705b9" />
+
+The “About Us” section is validated to ensure it properly displays the clinic’s mission and vision, maintains consistency with the site’s visual design, and is readable across different devices.
+
+#### Consistent Visual Identity
+
+US-003 — Consistent Visual Identity
+
+User story
+
+As the clinic owner, I want the entire site to reflect Dental Expertos' brand identity, so that it projects professionalism and coherence.
+
+Acceptance criteria
+
+* The official logo appears in the header and footer
+* Colors, typography, and styles are consistent across all sections
+* The site favicon uses the official logo
+* No visual elements contradict the professional dental image
+
+<img width="1587" height="71" alt="image" src="https://github.com/user-attachments/assets/0614cb0b-847b-46c2-b9b3-4fef35db6f31" />
+<img width="1919" height="365" alt="image" src="https://github.com/user-attachments/assets/66c448d4-d2f7-4e74-8099-b8dd66503360" />
+
+The site is validated to ensure a consistent visual identity, including the presence of the official logo in both header and footer, and uniform use of colors, typography, and styles across all sections.
+
+#### Navigation Navbar
+
+US-004 — Navigation Navbar
+
+User story
+
+As a visitor, I want a clear and accessible navigation menu, so that I can easily move between sections of the site.
+
+Acceptance criteria
+
+* The navbar is sticky (remains visible on scroll)
+* On mobile a functional hamburger menu is displayed
+* Links smoothly anchor to each section (smooth scroll)
+* The active item is visually highlighted
+* The logo in the navbar takes the user back to the top of the page
+
+<img width="1919" height="152" alt="image" src="https://github.com/user-attachments/assets/494426a6-d031-4ce1-8aef-126cedc12cc6" />
+
+The navigation bar is validated to ensure it is clear, accessible, and functional. It remains visible (sticky) during scroll, includes a working hamburger menu on mobile, and allows smooth navigation between sections. The active section is visually highlighted, and the logo redirects users to the top of the page.
+
+### 4.2 EPIC 2
+
+#### Services Catalog
+
+US-005 — Services Catalog
+
+User story
+
+As a potential patient, I want to see all dental services with their descriptions and a way to contact the clinic for each one, so that I know if they cover my need and can act immediately.
+
+Acceptance criteria
+
+* At least 6 services are displayed in card format
+* Each card shows: icon, service name, 2-3 line description, and a WhatsApp CTA
+* The WhatsApp message for each CTA mentions the specific service
+* The language is accessible (not overly technical)
+* The grid is responsive: 1 column on mobile, 2 on tablet, 3 on desktop
+
+<img width="1919" height="925" alt="image" src="https://github.com/user-attachments/assets/db8d30a2-5bad-4deb-9603-a4ce5dac4e34" />
+
+The services catalog is validated to ensure at least 6 services are displayed in card format, each including an icon, service name, and a clear, accessible description.
+
+#### Highlight Feature Services
+
+US-006 — Highlight Featured Services
+
+User story
+
+As the clinic owner, I want to highlight the most in-demand services, so that patients are guided towards our flagship treatments.
+
+Acceptance criteria
+
+* At least 3 services can be visually marked as "featured" or "most requested"
+* Featured services have a distinct visual treatment (badge, border, color)
+* Featured content is editable from the project data without touching the template
+
+<img width="1919" height="657" alt="image" src="https://github.com/user-attachments/assets/19bf6153-4136-4de3-b4dd-13c9139cec2e" />
+
+The featured services section is validated to ensure that at least 3 services are highlighted as “featured” or “most requested,” with a distinct visual style that differentiates them from others.
+
+### 4.3 EPIC 3
+
+#### Team Profiles With Credentials
+
+US-007 — Team Profiles with Credentials
+
+User story
+
+As a potential patient, I want to learn about the clinic's specialists along with their academic background, so that I feel confident before my first appointment.
+
+Acceptance criteria
+
+* A profile is displayed for each available specialist
+* Each profile includes: professional photo, full name, specialty, credentials and academic background
+* Photos have a uniform size and crop
+* Information has no spelling errors or visibly incomplete data
+* The section is responsive and looks good on mobile
+
+<img width="1919" height="925" alt="image" src="https://github.com/user-attachments/assets/d27a76df-0bd7-4ce2-9c27-8a7878bc5976" />
+
+The team section is validated to ensure each specialist has a profile including a professional photo, full name, specialty, and description. Images are uniform in size and the design is consistent.
+
+### 4.4 EPIC 4
+
+#### Testimonial Sections With Ratings
+
+US-008 — Testimonials Section with Ratings
+
+User story
+
+As a visitor, I want to read other patients' experiences along with their ratings, so that I can decide with more confidence whether to book an appointment.
+
+Acceptance criteria
+
+* At least 4 patient testimonials are displayed
+* Each testimonial includes: name, photo or avatar, star rating (1-5), and text
+* Stars are rendered visually (not as plain text)
+* Testimonials are displayed in a functional Swiper carousel
+* The carousel has arrow and/or dot navigation
+* Touch swipe works correctly on mobile devices
+
+<img width="1919" height="931" alt="image" src="https://github.com/user-attachments/assets/0b8c4c55-859f-4fb7-9584-cf14daad9d20" />
+
+The testimonials section is validated to ensure at least 4 patient reviews are displayed, each including a name, photo or avatar, star rating, and text, within a functional carousel.
