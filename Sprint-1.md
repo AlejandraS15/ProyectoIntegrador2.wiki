@@ -122,7 +122,7 @@ Acceptance criteria
 * The background image or illustration is high quality and loads in under 3 seconds
 * Text meets sufficient contrast ratio (WCAG AA minimum)
 
-<img width="1919" height="929" alt="image" src="https://github.com/user-attachments/assets/53ab7948-8fd1-4a6f-8423-9e4b1a40429f" />
+<img width="1919" alt="image" src="https://github.com/user-attachments/assets/53ab7948-8fd1-4a6f-8423-9e4b1a40429f" />
 
 The hero section works properly and serves its purpose
 
@@ -141,7 +141,7 @@ Acceptance criteria
 * The design is consistent with the site's visual identity
 * The section is readable on all devices
 
-<img width="1919" height="930" alt="image" src="https://github.com/user-attachments/assets/c196c38d-6b71-4fed-b7ad-7e26167705b9" />
+<img width="1919" alt="image" src="https://github.com/user-attachments/assets/c196c38d-6b71-4fed-b7ad-7e26167705b9" />
 
 The “About Us” section is validated to ensure it properly displays the clinic’s mission and vision, maintains consistency with the site’s visual design, and is readable across different devices.
 
@@ -160,8 +160,8 @@ Acceptance criteria
 * The site favicon uses the official logo
 * No visual elements contradict the professional dental image
 
-<img width="1587" height="71" alt="image" src="https://github.com/user-attachments/assets/0614cb0b-847b-46c2-b9b3-4fef35db6f31" />
-<img width="1919" height="365" alt="image" src="https://github.com/user-attachments/assets/66c448d4-d2f7-4e74-8099-b8dd66503360" />
+<img width="1587" alt="image" src="https://github.com/user-attachments/assets/0614cb0b-847b-46c2-b9b3-4fef35db6f31" />
+<img width="1919" alt="image" src="https://github.com/user-attachments/assets/66c448d4-d2f7-4e74-8099-b8dd66503360" />
 
 The site is validated to ensure a consistent visual identity, including the presence of the official logo in both header and footer, and uniform use of colors, typography, and styles across all sections.
 
@@ -181,7 +181,7 @@ Acceptance criteria
 * The active item is visually highlighted
 * The logo in the navbar takes the user back to the top of the page
 
-<img width="1919" height="152" alt="image" src="https://github.com/user-attachments/assets/494426a6-d031-4ce1-8aef-126cedc12cc6" />
+<img width="1919" alt="image" src="https://github.com/user-attachments/assets/494426a6-d031-4ce1-8aef-126cedc12cc6" />
 
 The navigation bar is validated to ensure it is clear, accessible, and functional. It remains visible (sticky) during scroll, includes a working hamburger menu on mobile, and allows smooth navigation between sections. The active section is visually highlighted, and the logo redirects users to the top of the page.
 
@@ -203,7 +203,7 @@ Acceptance criteria
 * The language is accessible (not overly technical)
 * The grid is responsive: 1 column on mobile, 2 on tablet, 3 on desktop
 
-<img width="1919" height="925" alt="image" src="https://github.com/user-attachments/assets/db8d30a2-5bad-4deb-9603-a4ce5dac4e34" />
+<img width="1919" alt="image" src="https://github.com/user-attachments/assets/db8d30a2-5bad-4deb-9603-a4ce5dac4e34" />
 
 The services catalog is validated to ensure at least 6 services are displayed in card format, each including an icon, service name, and a clear, accessible description.
 
@@ -221,7 +221,7 @@ Acceptance criteria
 * Featured services have a distinct visual treatment (badge, border, color)
 * Featured content is editable from the project data without touching the template
 
-<img width="1919" height="657" alt="image" src="https://github.com/user-attachments/assets/19bf6153-4136-4de3-b4dd-13c9139cec2e" />
+<img width="1919" alt="image" src="https://github.com/user-attachments/assets/19bf6153-4136-4de3-b4dd-13c9139cec2e" />
 
 The featured services section is validated to ensure that at least 3 services are highlighted as “featured” or “most requested,” with a distinct visual style that differentiates them from others.
 
@@ -243,7 +243,7 @@ Acceptance criteria
 * Information has no spelling errors or visibly incomplete data
 * The section is responsive and looks good on mobile
 
-<img width="1919" height="925" alt="image" src="https://github.com/user-attachments/assets/d27a76df-0bd7-4ce2-9c27-8a7878bc5976" />
+<img width="1919" alt="image" src="https://github.com/user-attachments/assets/d27a76df-0bd7-4ce2-9c27-8a7878bc5976" />
 
 The team section is validated to ensure each specialist has a profile including a professional photo, full name, specialty, and description. Images are uniform in size and the design is consistent.
 
@@ -266,7 +266,7 @@ Acceptance criteria
 * The carousel has arrow and/or dot navigation
 * Touch swipe works correctly on mobile devices
 
-<img width="1919" height="931" alt="image" src="https://github.com/user-attachments/assets/0b8c4c55-859f-4fb7-9584-cf14daad9d20" />
+<img width="1919" alt="image" src="https://github.com/user-attachments/assets/0b8c4c55-859f-4fb7-9584-cf14daad9d20" />
 
 The testimonials section is validated to ensure at least 4 patient reviews are displayed, each including a name, photo or avatar, star rating, and text, within a functional carousel.
 
