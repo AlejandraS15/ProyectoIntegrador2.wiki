@@ -290,3 +290,23 @@ Acceptance criteria
 The photo gallery section is validated to ensure it displays at least 6 images of the facilities in an attractive layout, with optimized images (WebP, lazy loading) and no distortion across devices.
 
 Since this section has not been implemented yet, none of the acceptance criteria can be verified.
+
+### 4.6 EPIC 6
+
+#### Contextual Booking CTA
+
+User story
+
+As a patient interested in a specific service, I want to book an appointment related to that service directly from the same section, so that I don't have to search for how to contact them.
+
+Acceptance criteria
+
+* The WhatsApp message includes the name of the service of interest
+* Each relevant section (Hero, Services, Team) has at least one visible CTA
+* CTAs are consistent in design and behavior
+* They work correctly on both mobile (WhatsApp app) and desktop (WhatsApp Web)
+
+<img width="1533" height="929" alt="image" src="https://github.com/user-attachments/assets/2c386bd4-b24b-475b-b8fc-a68c2959a308" />
+<img width="1317" height="924" alt="image" src="https://github.com/user-attachments/assets/1d1178aa-2f16-4268-a12d-6ec7fe9260e8" />
+It is validated that visible contact buttons are present in key sections and allow users to easily start a WhatsApp conversation.
+The site meets these criteria, as CTAs are present, consistent in design, and enable easy contact from different sections.
