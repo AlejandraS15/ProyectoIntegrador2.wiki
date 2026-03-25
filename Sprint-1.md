@@ -269,3 +269,24 @@ Acceptance criteria
 <img width="1919" height="931" alt="image" src="https://github.com/user-attachments/assets/0b8c4c55-859f-4fb7-9584-cf14daad9d20" />
 
 The testimonials section is validated to ensure at least 4 patient reviews are displayed, each including a name, photo or avatar, star rating, and text, within a functional carousel.
+
+### 4.5 EPIC 5
+
+#### Photo Gallery
+
+US-009 — Photo Gallery
+
+User story
+
+As a potential patient, I want to see photos of the facilities, so that I know what the place looks like before visiting.
+
+Acceptance criteria
+
+* The gallery displays at least 6 images of the facilities
+* Images are optimized with Nuxt Image (WebP format, lazy loading)
+* The gallery has an attractive layout (grid or carousel)
+* Images do not distort or pixelate on any device
+
+The photo gallery section is validated to ensure it displays at least 6 images of the facilities in an attractive layout, with optimized images (WebP, lazy loading) and no distortion across devices.
+
+Since this section has not been implemented yet, none of the acceptance criteria can be verified.
