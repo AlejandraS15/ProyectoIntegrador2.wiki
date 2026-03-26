@@ -122,7 +122,7 @@ Acceptance criteria
 * The background image or illustration is high quality and loads in under 3 seconds
 * Text meets sufficient contrast ratio (WCAG AA minimum)
 
-<img width="1919" alt="image" src="https://github.com/user-attachments/assets/53ab7948-8fd1-4a6f-8423-9e4b1a40429f" />
+<img width="1000" alt="image" src="https://github.com/user-attachments/assets/53ab7948-8fd1-4a6f-8423-9e4b1a40429f" />
 
 The hero section works properly and serves its purpose
 
@@ -141,7 +141,7 @@ Acceptance criteria
 * The design is consistent with the site's visual identity
 * The section is readable on all devices
 
-<img width="1919" alt="image" src="https://github.com/user-attachments/assets/c196c38d-6b71-4fed-b7ad-7e26167705b9" />
+<img width="1000" alt="image" src="https://github.com/user-attachments/assets/c196c38d-6b71-4fed-b7ad-7e26167705b9" />
 
 The “About Us” section is validated to ensure it properly displays the clinic’s mission and vision, maintains consistency with the site’s visual design, and is readable across different devices.
 
@@ -160,8 +160,8 @@ Acceptance criteria
 * The site favicon uses the official logo
 * No visual elements contradict the professional dental image
 
-<img width="1587" alt="image" src="https://github.com/user-attachments/assets/0614cb0b-847b-46c2-b9b3-4fef35db6f31" />
-<img width="1919" alt="image" src="https://github.com/user-attachments/assets/66c448d4-d2f7-4e74-8099-b8dd66503360" />
+<img width="1000" alt="image" src="https://github.com/user-attachments/assets/0614cb0b-847b-46c2-b9b3-4fef35db6f31" />
+<img width="1000" alt="image" src="https://github.com/user-attachments/assets/66c448d4-d2f7-4e74-8099-b8dd66503360" />
 
 The site is validated to ensure a consistent visual identity, including the presence of the official logo in both header and footer, and uniform use of colors, typography, and styles across all sections.
 
@@ -203,7 +203,7 @@ Acceptance criteria
 * The language is accessible (not overly technical)
 * The grid is responsive: 1 column on mobile, 2 on tablet, 3 on desktop
 
-<img width="1919" alt="image" src="https://github.com/user-attachments/assets/db8d30a2-5bad-4deb-9603-a4ce5dac4e34" />
+<img width="1000" alt="image" src="https://github.com/user-attachments/assets/db8d30a2-5bad-4deb-9603-a4ce5dac4e34" />
 
 The services catalog is validated to ensure at least 6 services are displayed in card format, each including an icon, service name, and a clear, accessible description.
 
@@ -221,7 +221,7 @@ Acceptance criteria
 * Featured services have a distinct visual treatment (badge, border, color)
 * Featured content is editable from the project data without touching the template
 
-<img width="1919" alt="image" src="https://github.com/user-attachments/assets/19bf6153-4136-4de3-b4dd-13c9139cec2e" />
+<img width="1000" alt="image" src="https://github.com/user-attachments/assets/19bf6153-4136-4de3-b4dd-13c9139cec2e" />
 
 The featured services section is validated to ensure that at least 3 services are highlighted as “featured” or “most requested,” with a distinct visual style that differentiates them from others.
 
@@ -243,7 +243,7 @@ Acceptance criteria
 * Information has no spelling errors or visibly incomplete data
 * The section is responsive and looks good on mobile
 
-<img width="1919" alt="image" src="https://github.com/user-attachments/assets/d27a76df-0bd7-4ce2-9c27-8a7878bc5976" />
+<img width="1000" alt="image" src="https://github.com/user-attachments/assets/d27a76df-0bd7-4ce2-9c27-8a7878bc5976" />
 
 The team section is validated to ensure each specialist has a profile including a professional photo, full name, specialty, and description. Images are uniform in size and the design is consistent.
 
@@ -266,7 +266,7 @@ Acceptance criteria
 * The carousel has arrow and/or dot navigation
 * Touch swipe works correctly on mobile devices
 
-<img width="1919" alt="image" src="https://github.com/user-attachments/assets/0b8c4c55-859f-4fb7-9584-cf14daad9d20" />
+<img width="1000" alt="image" src="https://github.com/user-attachments/assets/0b8c4c55-859f-4fb7-9584-cf14daad9d20" />
 
 The testimonials section is validated to ensure at least 4 patient reviews are displayed, each including a name, photo or avatar, star rating, and text, within a functional carousel.
 
@@ -345,7 +345,7 @@ Acceptance criteria
 * The button does not obstruct important content on mobile
 * The button has an animation or "active" indicator
 
-<img width="1524" height="924" alt="image" src="https://github.com/user-attachments/assets/d36a0db2-1c02-46c5-a3b7-9b005be8bef5" />
+<img width="1000" height="924" alt="image" src="https://github.com/user-attachments/assets/d36a0db2-1c02-46c5-a3b7-9b005be8bef5" />
 It is validated that a floating WhatsApp button is visible across the site, allowing users to quickly contact the clinic with a predefined message.
 
 Based on the code, this functionality is implemented: the button is present, accessible across sections, and enables quick contact. However, animation or visual activity indicators cannot be fully confirmed from code alone.
@@ -365,5 +365,171 @@ Acceptance criteria
 * The phone number is clickable (tel: link) on mobile
 * The information is accurate and up to date
 
-<img width="1219" height="928" alt="image" src="https://github.com/user-attachments/assets/01c47d5b-c5db-40a2-a84e-1b329f93adf1" />
+<img width="1000" height="927" alt="image" src="https://github.com/user-attachments/assets/26911c38-cf69-456c-a212-489932489592" />
 
+It is validated that contact information is easy to find and includes phone number, address, email, and business hours.
+
+Based on the code, the information is displayed in the footer and is accessible. However, the phone number and Google Maps link are not yet implemented as clickable actions.
+
+### 4.7 EPIC 7
+
+#### Basic SEO Optimization 
+
+US-014 — Basic SEO Optimization
+
+User story
+
+As the clinic owner, I want the site to appear in Google searches related to dentistry in my city, so that I can attract patients organically.
+
+Acceptance criteria
+
+* Each page has a unique and descriptive title and meta description
+* Images have descriptive alt attributes
+* The site has an automatically generated sitemap.xml
+* The robots.txt file is correctly configured
+* URLs are clean and semantic
+
+It is validated that the site follows basic SEO best practices, including proper titles and descriptions, image alt attributes, sitemap, robots.txt, and clean URLs.
+
+Based on the code, these elements are correctly implemented.
+
+#### Performance & Fast Load
+
+US-015 — Performance & Fast Load
+
+User story
+
+As a visitor, I want the site to load quickly on my phone, so that I don't abandon it due to slowness.
+
+Acceptance criteria
+
+* Lighthouse Performance score is ≥ 85
+* Images use WebP format and have lazy loading
+* No render-blocking resources in above-the-fold content
+* LCP (Largest Contentful Paint) is under 2.5 seconds
+
+It is validated that the site loads quickly and efficiently, optimizing images, avoiding render-blocking resources, and meeting good performance metrics.
+
+Based on the code and real testing performed, the site meets the defined performance criteria.
+
+#### Full Responsive Design
+
+US-016 — Full Responsive Design
+
+User story
+
+As a patient browsing from their phone, I want the site to look and work perfectly on my device, so that I have a good experience regardless of screen size.
+
+Acceptance criteria
+
+* The site is fully functional at: 375px (iPhone SE), 768px (tablet) and 1280px (desktop)
+* No horizontal scroll at any breakpoint
+* Text is readable without zooming
+* Buttons and touch elements have a minimum 44×44px touch area
+
+It is validated that the site provides a fully responsive experience across different screen sizes, ensuring proper functionality, readability, and usability on mobile, tablet, and desktop devices.
+
+Based on the code and real testing performed, the site adapts correctly to different breakpoints, maintains readability, avoids horizontal scrolling, and provides adequately sized touch elements.
+
+#### Analytics & Monitoring
+
+US-017 — Analytics & Monitoring
+
+User story
+
+As the clinic owner, I want to know how many people visit the site and which sections they view the most, so that I can make decisions about content and featured services.
+
+Acceptance criteria
+
+* Google Analytics 4 is configured and receiving data
+* Microsoft Clarity is active with session recordings enabled
+* Key events are tracked: WhatsApp click, services view, team view
+* The analytics script does not drop the performance score below 85
+
+It is validated that the site includes analytics and monitoring tools to track user behavior, including visits, most viewed sections, and key events.
+
+Based on the implementation and testing performed, Google Analytics 4 and Microsoft Clarity are properly configured, key events are tracked, and site performance is not affected.
+
+### 4.8 EPIC 8
+
+#### Appointment Request Form
+
+US-018 — Appointment Request Form
+
+User story
+
+As a patient, I want to fill out a form to request an appointment, so that I can do it in an organized way without needing to open WhatsApp.
+
+Acceptance criteria
+
+* The form includes: full name, phone number, email, service of interest, preferred date and optional message
+* All required fields are clearly marked
+* Validation runs in real time using VeeValidate + Zod
+* The submit button is disabled while the request is being processed
+* A clear confirmation message is shown upon successful submission
+
+It is validated that the site includes an appointment request form with all required fields, clear validation, and proper user feedback during and after submission.
+
+Based on the current implementation, this functionality is not present, so none of the acceptance criteria can be verified.
+
+#### Form Field Validation
+
+US-019 — Form Field Validation
+
+User story
+
+As a visitor, I want to receive clear error messages if I fill out the form incorrectly, so that I can fix it easily without frustration.
+
+Acceptance criteria
+
+* Each field shows its specific error below (not a generic message)
+* Email validates correct format in real time
+* Phone number accepts only valid numeric format
+* Date field does not allow past dates or non-business days
+* The form cannot be submitted with required fields empty
+
+It is validated that the form provides clear and specific error messages for each field, with real-time validation and proper restrictions to prevent incorrect submissions.
+
+Since the form has not been implemented yet, these criteria cannot be verified.
+
+#### Email Notification System
+
+US-020 — Email Notification System
+
+User story
+
+As the clinic owner and as a patient, we both want to receive an email confirmation when an appointment is requested, so that both parties are informed throughout the process.
+
+Acceptance criteria
+
+* The clinic receives an email with all patient data (name, service, date, contact)
+* The patient receives a confirmation email with a summary of their request and estimated response time
+* Both emails are sent via Resend
+* Email design is consistent with Dental Expertos' visual identity
+* If sending fails, the system shows a friendly error and invites the user to contact via WhatsApp
+
+It is validated that the system sends email notifications to both the clinic and the patient when an appointment is requested, including all relevant information and proper feedback in case of failure.
+
+Since the appointment form is not implemented, this functionality cannot be verified.
+
+### 4.9 EPIC 9
+
+#### AI Powered Virtual Assistant
+
+US-021 — Chat Widget on the Site
+
+User story
+
+As a visitor with questions, I want access to a virtual assistant on the site, so that I can get answers without having to call or wait for a response.
+
+Acceptance criteria
+
+* The chat widget is visible as a floating button on all pages
+* Clicking it opens a chat window without leaving the site
+* The widget design is consistent with Dental Expertos' visual identity
+* The widget does not interfere with the WhatsApp button or other floating elements
+* It is fully functional on mobile
+
+It is validated that the site includes a chat widget accessible through a floating button, allowing users to interact without leaving the page and maintaining consistency with the site’s design.
+
+Based on the current implementation, this functionality is not present, so the acceptance criteria cannot be verified.
