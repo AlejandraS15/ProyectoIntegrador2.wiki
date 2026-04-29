@@ -38,45 +38,7 @@
 
 ### Sub-section 5: Risks
 
-#### 5.1 Risk Inventory
-
-| Code | Risk | Description |
-| --- | --- | --- |
-| R1 | [TO COMPLETE: brief description of what goes here] | [TO COMPLETE: brief description of what goes here] |
-| R2 | [TO COMPLETE: brief description of what goes here] | [TO COMPLETE: brief description of what goes here] |
-| R3 | [TO COMPLETE: brief description of what goes here] | [TO COMPLETE: brief description of what goes here] |
-| R4 | [TO COMPLETE: brief description of what goes here] | [TO COMPLETE: brief description of what goes here] |
-| R5 | [TO COMPLETE: brief description of what goes here] | [TO COMPLETE: brief description of what goes here] |
-
-#### 5.2 Probability and Impact Matrix
-
-| Probability / Impact | Negligible | Marginal | Moderate | Critical | Catastrophic | Risks in This Probability Row |
-| --- | --- | --- | --- | --- | --- | --- |
-| Certain | Minimal | Low | Moderate | High | Extreme | [TO COMPLETE: brief description of what goes here] |
-| Very Likely | Minimal | Low | Moderate | High | Extreme | [TO COMPLETE: brief description of what goes here] |
-| Possible | Minimal | Low | Moderate | High | Extreme | [TO COMPLETE: brief description of what goes here] |
-| Unlikely | Minimal | Low | Moderate | High | Extreme | [TO COMPLETE: brief description of what goes here] |
-| Rare | Minimal | Low | Moderate | High | Extreme | [TO COMPLETE: brief description of what goes here] |
-
-#### 5.3 RACI Matrix
-
-| Activity | Product Owner | Scrum Master | Tech Lead | Stakeholder |
-| --- | --- | --- | --- | --- |
-| [TO COMPLETE: brief description of what goes here] | A | R | C | I |
-| [TO COMPLETE: brief description of what goes here] | R | A | C | I |
-| [TO COMPLETE: brief description of what goes here] | C | R | A | I |
-| [TO COMPLETE: brief description of what goes here] | I | C | R | A |
-| [TO COMPLETE: brief description of what goes here] | A | C | I | R |
-
-#### 5.4 Mitigation Strategies
-
-| Risk Code | Strategy | Owner | Deadline |
-| --- | --- | --- | --- |
-| R1 | [TO COMPLETE: brief description of what goes here] | [TO COMPLETE: brief description of what goes here] | [TO COMPLETE: brief description of what goes here] |
-| R2 | [TO COMPLETE: brief description of what goes here] | [TO COMPLETE: brief description of what goes here] | [TO COMPLETE: brief description of what goes here] |
-| R3 | [TO COMPLETE: brief description of what goes here] | [TO COMPLETE: brief description of what goes here] | [TO COMPLETE: brief description of what goes here] |
-| R4 | [TO COMPLETE: brief description of what goes here] | [TO COMPLETE: brief description of what goes here] | [TO COMPLETE: brief description of what goes here] |
-| R5 | [TO COMPLETE: brief description of what goes here] | [TO COMPLETE: brief description of what goes here] | [TO COMPLETE: brief description of what goes here] |
+[Click here](https://eafit-my.sharepoint.com/:w:/g/personal/lhoyosp1_eafit_edu_co/IQCl0WCzPa9wSYhW0QEFzQ6YAYEdOjpUNU6a--SqZ5d8PZY?e=HY5r2i)
 
 ## Section 2 — Automated Software Testing
 
