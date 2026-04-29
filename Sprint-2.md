@@ -80,26 +80,47 @@
 
 ## Section 2 — Automated Software Testing
 
-The testing strategy for this sprint is based on a layered approach that combines Vitest for unit verification and Playwright for end-to-end validation within Nuxt 3, ensuring that critical user interactions and application behavior can be assessed consistently. [TO COMPLETE: justification of the strategy chosen by the team].
+Note: This section documents the planned testing strategy. Implementation takes place during Sprint 2 development. All features must have at least 2 tests: one for the happy path and one for an alternative flow.
 
-### Strategy Table
+### Testing stack
 
-| Feature | Test Type | Justification |
+| Layer | Tool | Scope |
 | --- | --- | --- |
-| Section navigation | [TO COMPLETE: brief description of what goes here] | [TO COMPLETE: brief description of what goes here] |
-| WhatsApp redirect | [TO COMPLETE: brief description of what goes here] | [TO COMPLETE: brief description of what goes here] |
-| Image gallery loading | [TO COMPLETE: brief description of what goes here] | [TO COMPLETE: brief description of what goes here] |
-| Professional team display | [TO COMPLETE: brief description of what goes here] | [TO COMPLETE: brief description of what goes here] |
-| Dental services display | [TO COMPLETE: brief description of what goes here] | [TO COMPLETE: brief description of what goes here] |
-| Testimonials display | [TO COMPLETE: brief description of what goes here] | [TO COMPLETE: brief description of what goes here] |
+| Unit | Vitest | Pure logic in src/data/ and src/services/ |
+| Integration | Vitest + Supertest | HTTP routes, controllers, status codes, rendered HTML |
+| E2E | Playwright | Complete user flows in the browser |
 
-> Each feature must have at least 2 tests: happy path + alternative flow.
+### Test plan by layer
 
-### Extras
+#### Layer 1 — Unit tests (Vitest)
 
-- [ ] Fix issues detected in Sprint 1 by static analysis tools
-- [ ] Run automated tests on every PR and block merge if tests fail
-- [ ] Track code coverage
+| ID | Feature under test | File | Test type | Happy path | Alternative flow | Justification |
+| --- | --- | --- | --- | --- | --- | --- |
+| UT-01 | Get all treatments by language | src/data/treatments.ts — getTreatmentDetails(lang) | Unit | Returns full array for es | Returns full array for en | Core data function used by every treatment page render |
+| UT-02 | Find treatment by slug | src/data/treatments.ts — findTreatmentBySlug(slug, lang) | Unit | Returns correct treatment for valid slug | Returns undefined for unknown slug | Drives the detail page and the 404 logic |
+| UT-03 | Get result cases by language | src/data/results.ts — getResultCases(lang) | Unit | Returns array with correct localized text for es | Returns array with correct localized text for en | All before/after content depends on this function |
+| UT-04 | ResultsService wrapper | src/services/resultsService.ts — getPageData(lang) | Unit | Returns same data as getResultCases for es | Returns same data as getResultCases for en | Service layer abstraction must not lose or transform data |
+| UT-05 | WhatsApp URL generation | src/config/i18n.ts — whatsappUrl(message) | Unit | Returns valid wa.me URL with encoded message | Returns valid URL when message contains special characters | WhatsApp redirect is the primary CTA of the entire site |
+
+#### Layer 2 — Integration tests (Vitest + Supertest)
+
+| ID | Route | Test type | Happy path | Alternative flow | Justification |
+| --- | --- | --- | --- | --- | --- |
+| IT-01 | GET / | Integration | Returns HTTP 200 and HTML contains clinic name | Request with Accept-Language: en header renders English content | Home page is the main entry point |
+| IT-02 | GET /tratamientos | Integration | Returns HTTP 200 and HTML contains treatment list | /en/treatments returns same list in English | Treatments listing must work in both languages |
+| IT-03 | GET /tratamientos/:slug | Integration | Returns HTTP 200 for a valid slug | Returns HTTP 404 for an unknown slug | Detail page depends on slug resolution — 404 handling is critical |
+| IT-04 | GET /contacto | Integration | Returns HTTP 200 and HTML contains WhatsApp link (wa.me) | /en/contact returns same page in English | Contact page must always expose the WhatsApp CTA |
+| IT-05 | GET /resultados | Integration | Returns HTTP 200 and HTML contains before/after cases | /en/results returns localized content | Results page depends on the full data → service → controller → view chain |
+| IT-06 | GET /en/* localized routes | Integration | All /en/ prefixed routes return HTTP 200 | Unknown /en/ route returns HTTP 404 | i18n routing must not break any page |
+
+#### Layer 3 — E2E tests (Playwright)
+
+| ID | User flow | Happy path | Alternative flow | Justification |
+| --- | --- | --- | --- | --- |
+| E2E-01 | WhatsApp redirect | User clicks the floating WhatsApp button → browser navigates to a URL starting with https://wa.me/ | User clicks the WhatsApp link inside /contacto → same redirect occurs | WhatsApp is the only conversion mechanism on the site |
+| E2E-02 | Navigation between pages | User clicks each nav link from the home page → each page loads with HTTP 200 and correct heading | User navigates directly by URL to each page → same result | Full navigation chain must work end to end |
+| E2E-03 | Treatment detail flow | User goes to /tratamientos, clicks a treatment card → detail page loads with correct title and content | User manually enters /tratamientos/invalid-slug → 404 page is shown | The listing-to-detail flow is the most complex user journey on the site |
+| E2E-04 | Language switch | User on /nosotros clicks the language toggle → redirected to /en/about with English content | User navigates directly to /en/about without using the toggle → same English content shown | Bilingual support must work both through the UI and via direct URL |
 
 ## Section 3 — Usability Testing Protocol
 
