@@ -88,44 +88,83 @@ Note: This section documents the planned testing strategy. Implementation takes 
 
 > NOTE: Only planned in Sprint 2. Execution takes place in Sprint 3.
 
+### Context
+
+The usability tests will be conducted on the DENTAL EXPERTOS corporate website. The goal is to evaluate whether real users can navigate the site, find key information, and complete the main action (booking an appointment via WhatsApp) without friction or confusion.
+
 ### 3.1 Testing Objective
 
-[TO COMPLETE: brief description of what goes here]
+Evaluate the ease of use, clarity of navigation, and effectiveness of the WhatsApp booking flow for young users aged 18–30, with intermediate to advanced digital literacy.
 
 ### 3.2 Participants
 
-| Profile | Quantity | Selection criteria |
-| --- | --- | --- |
-| [TO COMPLETE: brief description of what goes here] | [TO COMPLETE: brief description of what goes here] | [TO COMPLETE: brief description of what goes here] |
-| [TO COMPLETE: brief description of what goes here] | [TO COMPLETE: brief description of what goes here] | [TO COMPLETE: brief description of what goes here] |
-| [TO COMPLETE: brief description of what goes here] | [TO COMPLETE: brief description of what goes here] | [TO COMPLETE: brief description of what goes here] |
+| # | Profile | Quantity | Selection criteria |
+| --- | --- | --- | --- |
+| 1 | Young adult, 18–22 years old | [TO COMPLETE: number] | University student or recent graduate, smartphone user, active WhatsApp user |
+| 2 | Young adult, 23–26 years old | [TO COMPLETE: number] | Employed or freelance, uses digital services regularly, has searched for health services online |
+| 3 | Young adult, 27–30 years old | [TO COMPLETE: number] | Has visited a dental clinic at least once, comfortable navigating websites on mobile and desktop |
 
-Target audience: patients aged 25–55, middle-to-upper class.
+Total participants: [TO COMPLETE] — Recommended minimum: 5 users
 
 ### 3.3 Tasks to Perform
 
-1. [TO COMPLETE: real user goal]
-2. [TO COMPLETE: real user goal]
-3. [TO COMPLETE: real user goal]
-4. [TO COMPLETE: real user goal]
-5. [TO COMPLETE: real user goal]
+Each task must be given to the user as a realistic goal, without telling them where to find the answer or which button to click.
+
+| # | Task | Success criteria |
+| --- | --- | --- |
+| T-01 | Find out what dental treatments DENTAL EXPERTOS offers | User reaches the treatments page and can name at least one treatment |
+| T-02 | Find the professional team and identify at least one specialist | User reaches the staff page and reads a specialist's name or credentials |
+| T-03 | Book an appointment using WhatsApp | User clicks the WhatsApp button or link and the redirect to wa.me is triggered |
+| T-04 | Find the clinic's location or contact information | User reaches the contact page or finds the address/map in the footer |
+| T-05 | View before and after results of a dental treatment | User reaches the results or media page and views at least one before/after case |
+| T-06 | Switch the site language to English | User finds and uses the language toggle and confirms the content changed |
 
 ### 3.4 Hypotheses and Research Questions
 
-| Hypothesis | Research Question | Evaluation Criterion (time / success rate / errors / satisfaction) |
-| --- | --- | --- |
-| [TO COMPLETE: brief description of what goes here] | [TO COMPLETE: brief description of what goes here] | [TO COMPLETE: brief description of what goes here] |
-| [TO COMPLETE: brief description of what goes here] | [TO COMPLETE: brief description of what goes here] | [TO COMPLETE: brief description of what goes here] |
-| [TO COMPLETE: brief description of what goes here] | [TO COMPLETE: brief description of what goes here] | [TO COMPLETE: brief description of what goes here] |
-| [TO COMPLETE: brief description of what goes here] | [TO COMPLETE: brief description of what goes here] | [TO COMPLETE: brief description of what goes here] |
+| # | Hypothesis | Research question | Evaluation criterion |
+| --- | --- | --- | --- |
+| H-01 | Young users will find the WhatsApp button without assistance in under 20 seconds | How long does it take a user to locate and click the WhatsApp CTA? | Time to first click (seconds) |
+| H-02 | Users aged 18–30 will intuitively use the language toggle due to their digital familiarity | Do young users notice and use the language switch without assistance? | Success rate (%) + number of errors |
+| H-03 | Users can identify the available treatments without reading every detail | Can users name at least one treatment after browsing the treatments page? | Task success rate (%) |
+| H-04 | The before/after results section generates trust and influences the decision to book | Do users spontaneously mention the results section as a trust factor? | Qualitative response during debrief |
+| H-05 | Navigation between pages is intuitive and requires no explanation | How many users complete T-01 through T-05 without asking for help? | Number of assists needed per task |
 
 ### 3.5 Success Metrics
 
-| Metric | Expected Value | Measurement Instrument |
+| Metric | Expected value | Measurement instrument |
 | --- | --- | --- |
-| [TO COMPLETE: brief description of what goes here] | [TO COMPLETE: brief description of what goes here] | [TO COMPLETE: brief description of what goes here] |
-| [TO COMPLETE: brief description of what goes here] | [TO COMPLETE: brief description of what goes here] | [TO COMPLETE: brief description of what goes here] |
-| [TO COMPLETE: brief description of what goes here] | [TO COMPLETE: brief description of what goes here] | [TO COMPLETE: brief description of what goes here] |
+| Task success rate | ≥ 80% per task | Observer checklist during session |
+| Average time per task | ≤ 60 seconds for T-01, T-03, T-04 | Stopwatch or screen recording timestamp |
+| Number of errors per task | ≤ 2 per user per task | Observer error log |
+| User satisfaction score | ≥ 4 out of 5 | Post-session SUS (System Usability Scale) questionnaire |
+| Number of users requiring assistance | ≤ 1 out of total participants per task | Observer assistance log |
+
+### 3.6 Session Structure
+
+| Phase | Duration | Description |
+| --- | --- | --- |
+| Introduction | 5 min | Explain the purpose of the session, obtain consent, clarify that the site is being tested not the user |
+| Warm-up | 5 min | Ask the user about their experience with dental clinics and websites |
+| Task execution | 20–30 min | User performs tasks T-01 to T-06 while thinking aloud |
+| Debrief | 10 min | Open questions about overall impression, confusing elements, and suggestions |
+| SUS questionnaire | 5 min | User fills out the satisfaction questionnaire |
+
+### 3.7 Materials Needed
+
+- Device for the test (desktop or mobile — [TO COMPLETE: specify which])
+- Screen recording tool ([TO COMPLETE: specify which, e.g. Loom, OBS])
+- Printed or digital task cards (one per task, no hints)
+- Observer notes template (one sheet per participant)
+- SUS questionnaire printed or in Google Forms
+- Consent form signed by each participant
+
+### 3.8 Roles During the Session
+
+| Role | Responsible | Description |
+| --- | --- | --- |
+| Facilitator | [TO COMPLETE] | Reads tasks, guides the session, does not help the user |
+| Observer | [TO COMPLETE] | Takes notes, logs errors and assists, does not intervene |
+| Participant | Real user | Performs tasks and thinks aloud |
 
 ## Section 4 — MVP V2 Development
 
