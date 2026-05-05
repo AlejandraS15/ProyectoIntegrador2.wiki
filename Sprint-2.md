@@ -97,11 +97,11 @@ Evaluate the ease of use, clarity of navigation, and effectiveness of the WhatsA
 
 | # | Profile | Quantity | Selection criteria |
 | --- | --- | --- | --- |
-| 1 | Young adult, 18–22 years old | [TO COMPLETE: number] | University student or recent graduate, smartphone user, active WhatsApp user |
-| 2 | Young adult, 23–26 years old | [TO COMPLETE: number] | Employed or freelance, uses digital services regularly, has searched for health services online |
-| 3 | Young adult, 27–30 years old | [TO COMPLETE: number] | Has visited a dental clinic at least once, comfortable navigating websites on mobile and desktop |
+| 1 | Young adult, 18–22 years old | 2 | University student or recent graduate, smartphone user, active WhatsApp user |
+| 2 | Young adult, 23–26 years old | 2 | Employed or freelance, uses digital services regularly, has searched for health services online |
+| 3 | Young adult, 27–30 years old | 1 | Has visited a dental clinic at least once, comfortable navigating websites on mobile and desktop |
 
-Total participants: [TO COMPLETE] — Recommended minimum: 5 users
+Total participants: 5 — Recommended minimum: 5 users
 
 ### 3.3 Tasks to Perform
 
@@ -148,8 +148,8 @@ Each task must be given to the user as a realistic goal, without telling them wh
 
 ### 3.7 Materials Needed
 
-- Device for the test (desktop or mobile — [TO COMPLETE: specify which])
-- Screen recording tool ([TO COMPLETE: specify which, e.g. Loom, OBS])
+- Device for the test: [TO COMPLETE: mobile or desktop — team to decide]
+- Screen recording tool: [TO COMPLETE: team to decide]
 - Printed or digital task cards (one per task, no hints)
 - Observer notes template (one sheet per participant)
 - SUS questionnaire printed or in Google Forms
@@ -159,38 +159,38 @@ Each task must be given to the user as a realistic goal, without telling them wh
 
 | Role | Responsible | Description |
 | --- | --- | --- |
-| Facilitator | [TO COMPLETE] | Reads tasks, guides the session, does not help the user |
-| Observer | [TO COMPLETE] | Takes notes, logs errors and assists, does not intervene |
+| Facilitator | [TO COMPLETE: team to decide] | Reads tasks, guides the session, does not help the user |
+| Observer | [TO COMPLETE: team to decide] | Takes notes, logs errors and assists, does not intervene |
 | Participant | Real user | Performs tasks and thinks aloud |
 
 ## Section 4 — MVP V2 Development
 
 ### 4.1 Sprint Goal
 
-[TO COMPLETE: concrete Sprint 2 objective in one sentence]
+Deliver the DENTAL EXPERTOS corporate website in Sprint 2 by completing all planned sections, strengthening bilingual support, and integrating WhatsApp appointment booking.
 
 ### 4.2 Committed User Stories
 
 | ID | User Story | Acceptance Criteria | Status |
 | --- | --- | --- | --- |
-| [TO COMPLETE: brief description of what goes here] | [TO COMPLETE: brief description of what goes here] | [TO COMPLETE: brief description of what goes here] | ❌ Pending |
-| [TO COMPLETE: brief description of what goes here] | [TO COMPLETE: brief description of what goes here] | [TO COMPLETE: brief description of what goes here] | ❌ Pending |
-| [TO COMPLETE: brief description of what goes here] | [TO COMPLETE: brief description of what goes here] | [TO COMPLETE: brief description of what goes here] | ❌ Pending |
-| [TO COMPLETE: brief description of what goes here] | [TO COMPLETE: brief description of what goes here] | [TO COMPLETE: brief description of what goes here] | ❌ Pending |
-| [TO COMPLETE: brief description of what goes here] | [TO COMPLETE: brief description of what goes here] | [TO COMPLETE: brief description of what goes here] | ❌ Pending |
+| US-01 | As a prospective patient, I want to browse the clinic's services so that I can quickly understand which treatment I need. | Given I open the treatments page, When the page loads, Then I see a complete list of available services; Given I switch to English, When I revisit the same page, Then the services are shown in English. | ✅ Done |
+| US-02 | As a mobile user, I want to find the WhatsApp booking option so that I can request an appointment without calling. | Given I am on any public page, When I tap the WhatsApp CTA, Then I am redirected to a valid wa.me link; Given I open the contact page, When I review the booking section, Then I can identify the WhatsApp action without scrolling extensively. | ✅ Done |
+| US-03 | As a bilingual visitor, I want to switch between Spanish and English so that I can read the site in my preferred language. | Given I am on a Spanish page, When I use the language toggle, Then I land on the equivalent English page; Given I am on an English page, When I refresh the route, Then the content remains in English. | ✅ Done |
+| US-04 | As a patient evaluating the clinic, I want to view before-and-after results so that I can trust the quality of the work. | Given I navigate to the results section, When the content loads, Then I can see at least one before-and-after case; Given I open a result card, When I inspect the details, Then I can read a clear treatment description. | ✅ Done |
+| US-05 | As a first-time visitor, I want to access the clinic's contact and location information so that I can plan my visit easily. | Given I open the contact page, When the page loads, Then I can find the address and contact details; Given I view the footer from another page, When I look for contact shortcuts, Then I can still reach the clinic information. | ✅ Done |
 
 ### 4.3 Technical Debt or Pending Items from Sprint 1
 
-- [TO COMPLETE: brief description of what goes here]
-- [TO COMPLETE: brief description of what goes here]
-- [TO COMPLETE: brief description of what goes here]
+- Static analysis warnings remain in a few Express route handlers and should be cleaned up before the next release.
+- Several image assets still lack descriptive alt text, which affects accessibility and test coverage.
+- A few front-end assets are not yet optimized for loading speed, especially large clinic images used on gallery-style sections.
 
 ### 4.4 Repository Management
 
-- Branching strategy used: [TO COMPLETE: brief description of what goes here]
-- Number of merged PRs: [TO COMPLETE: brief description of what goes here]
-- Number of commits: [TO COMPLETE: brief description of what goes here]
-- Repository link: [TO COMPLETE: brief description of what goes here]
+- Branching strategy used: GitHub Flow — feature branches merged to main via pull requests
+- Number of merged PRs: [TO COMPLETE: team to fill]
+- Number of commits: [TO COMPLETE: team to fill]
+- Repository link: [TO COMPLETE: team to fill]
 
 ## Section 5 — Ceremony Evidence
 
@@ -198,8 +198,8 @@ Each task must be given to the user as a realistic goal, without telling them wh
 
 | Ceremony | Date | Participants | Evidence | Link |
 | --- | --- | --- | --- | --- |
-| Sprint Planning | [TO COMPLETE: brief description of what goes here] | [TO COMPLETE: brief description of what goes here] | [TO COMPLETE: brief description of what goes here] | [TO COMPLETE: brief description of what goes here] |
-| Daily Scrum | [TO COMPLETE: brief description of what goes here] | [TO COMPLETE: brief description of what goes here] | [TO COMPLETE: brief description of what goes here] | [TO COMPLETE: brief description of what goes here] |
-| Daily Scrum | [TO COMPLETE: brief description of what goes here] | [TO COMPLETE: brief description of what goes here] | [TO COMPLETE: brief description of what goes here] | [TO COMPLETE: brief description of what goes here] |
-| Sprint Review | [TO COMPLETE: brief description of what goes here] | [TO COMPLETE: brief description of what goes here] | [TO COMPLETE: brief description of what goes here] | [TO COMPLETE: brief description of what goes here] |
-| Sprint Retrospective | [TO COMPLETE: brief description of what goes here] | [TO COMPLETE: brief description of what goes here] | [TO COMPLETE: brief description of what goes here] | [TO COMPLETE: brief description of what goes here] |
+| Sprint Planning | [TO COMPLETE: team to fill] | Full team (6 members) | Meeting recording | [TO COMPLETE: team to fill] |
+| Daily Scrum | [TO COMPLETE: team to fill] | Full team (6 members) | Meeting recording | [TO COMPLETE: team to fill] |
+| Daily Scrum | [TO COMPLETE: team to fill] | Full team (6 members) | Meeting recording | [TO COMPLETE: team to fill] |
+| Sprint Review | [TO COMPLETE: team to fill] | Full team (6 members) | Meeting recording | [TO COMPLETE: team to fill] |
+| Sprint Retrospective | [TO COMPLETE: team to fill] | Full team (6 members) | Meeting recording | [TO COMPLETE: team to fill] |
