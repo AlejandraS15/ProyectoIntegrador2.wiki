@@ -8,33 +8,30 @@
 
 | ITEMS | UNIT | UNIT COST | QUANTITY | SUBTOTAL |
 | --- | --- | --- | --- | --- |
-| Personnel | [TO COMPLETE: brief description of what goes here] | [TO COMPLETE: brief description of what goes here] | [TO COMPLETE: brief description of what goes here] | [TO COMPLETE: brief description of what goes here] |
-| Equipment | [TO COMPLETE: brief description of what goes here] | [TO COMPLETE: brief description of what goes here] | [TO COMPLETE: brief description of what goes here] | [TO COMPLETE: brief description of what goes here] |
-| Licenses | [TO COMPLETE: brief description of what goes here] | [TO COMPLETE: brief description of what goes here] | [TO COMPLETE: brief description of what goes here] | [TO COMPLETE: brief description of what goes here] |
-| Digital Assets | [TO COMPLETE: brief description of what goes here] | [TO COMPLETE: brief description of what goes here] | [TO COMPLETE: brief description of what goes here] | [TO COMPLETE: brief description of what goes here] |
-| Transportation | [TO COMPLETE: brief description of what goes here] | [TO COMPLETE: brief description of what goes here] | [TO COMPLETE: brief description of what goes here] | [TO COMPLETE: brief description of what goes here] |
-| Intellectual Property Registration | [TO COMPLETE: brief description of what goes here] | [TO COMPLETE: brief description of what goes here] | [TO COMPLETE: brief description of what goes here] | [TO COMPLETE: brief description of what goes here] |
-| Advertising | [TO COMPLETE: brief description of what goes here] | [TO COMPLETE: brief description of what goes here] | [TO COMPLETE: brief description of what goes here] | [TO COMPLETE: brief description of what goes here] |
-| TOTAL | [TO COMPLETE: brief description of what goes here] | [TO COMPLETE: brief description of what goes here] | [TO COMPLETE: brief description of what goes here] | [TO COMPLETE: brief description of what goes here] |
+| Personnel | 6 | $100.000 | 6 | $600.000 |
+| Equipment | 0 | 0 | 0 | 0 |
+| Licenses | 1 | $170.000 | 1 | $170.000 |
+| Digital Assets | 0 | 0 | 0 | 0 |
+| Transportation | 0 | 0 | 0 | 0 |
+| Intellectual Property Registration | 0 | 0 | 0 | 0 |
+| Advertising | 0 | 0 | 0 | 0 |
+| TOTAL |  $170.000 |
 
 #### 4.2 Operation Budget
 
 ##### Fixed Costs
 
-| Item | Monthly Value |
+| Item | Anual Value |
 | --- | --- |
-| [TO COMPLETE: brief description of what goes here] | [TO COMPLETE: brief description of what goes here] |
-| [TO COMPLETE: brief description of what goes here] | [TO COMPLETE: brief description of what goes here] |
-| [TO COMPLETE: brief description of what goes here] | [TO COMPLETE: brief description of what goes here] |
-| [TO COMPLETE: brief description of what goes here] | [TO COMPLETE: brief description of what goes here] |
+| 1 | $170.000 |
+
 
 ##### Variable Costs
 
 | Item | Value per unit or client |
 | --- | --- |
-| [TO COMPLETE: brief description of what goes here] | [TO COMPLETE: brief description of what goes here] |
-| [TO COMPLETE: brief description of what goes here] | [TO COMPLETE: brief description of what goes here] |
-| [TO COMPLETE: brief description of what goes here] | [TO COMPLETE: brief description of what goes here] |
+| Not relevant information | Not relevant information |
+
 
 ### Sub-section 5: Risks
 
