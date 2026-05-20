@@ -303,5 +303,36 @@ To access the user manual, please open the following link in your browser:
 
 This page provides a step-by-step guide on how to use the application, including its main features and functionalities.
 
+# CODE DEVELOPMENT – SPRINT 3
+
+The user stories proposed for Sprint 3 were successfully implemented within the MVP. The application includes the main sections of the website, functional navigation, content in Spanish and English, responsive design, custom styles, visual animations, and public deployment on [[Vercel](https://vercel.com/?utm_source=chatgpt.com)](https://vercel.com?utm_source=chatgpt.com).
+
+Development tools such as Git were properly used for project version control. The repository contains the source code required to build, run, and deploy the application, including views, routes, styles, scripts, build configuration, and production-required files.
+
+The delivered MVP corresponds to a functional version of the solution, accessible from the internet and ready to be evaluated through the deployment link.
 
 # Application Deployment
+
+The application has been successfully deployed to a public cloud environment using [[Vercel](https://vercel.com/?utm_source=chatgpt.com)](https://vercel.com?utm_source=chatgpt.com).
+
+Application link:
+[[Dental Expertos App](https://dental-expertos.vercel.app/?utm_source=chatgpt.com)](https://dental-expertos.vercel.app/?utm_source=chatgpt.com)
+
+Alternative home link:
+[[Dental Expertos Home](https://dental-expertos.vercel.app/inicio?utm_source=chatgpt.com)](https://dental-expertos.vercel.app/inicio?utm_source=chatgpt.com)
+
+The deployment allows access to the application from the internet without the need to run the project locally. The application successfully loads its main views, styles, animations, static resources, and MVP functionalities from the production environment.
+
+The deployment process was carried out by connecting the project to [[Vercel](https://vercel.com/?utm_source=chatgpt.com)](https://vercel.com?utm_source=chatgpt.com), where the application build process is executed and the necessary production files are published. The project can be maintained and scaled through new deployments whenever changes are made to the repository.
+
+The application can also be run locally for development purposes using the corresponding project commands, but the final access for evaluation is provided through the public [[Vercel](https://vercel.com/?utm_source=chatgpt.com)](https://vercel.com?utm_source=chatgpt.com) link.
+
+---
+
+**ACCESSIBILITY**
+
+Yes, the application is accessible from the internet through the public [[Vercel](https://vercel.com/?utm_source=chatgpt.com)](https://vercel.com?utm_source=chatgpt.com) link:
+
+[[Dental Expertos App](https://dental-expertos.vercel.app/?utm_source=chatgpt.com)](https://dental-expertos.vercel.app/?utm_source=chatgpt.com)
+
+---
