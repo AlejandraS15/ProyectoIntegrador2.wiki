@@ -5,7 +5,7 @@
 
 The proposed project is feasible from a technical, operational, and financial perspective. The development of an informational website for the dental clinic requires accessible technologies such as HTML, CSS, JavaScript, React, and hosting services, all of which are widely available and cost-effective.
 
-The estimated initial investment for the project includes web development and UI/UX design, domain registration, hosting services, and basic maintenance and deployment tools. The estimated annual operational cost for hosting and domain services is approximately 240,000 COP (This value is an estimation, in the practice when the app will be fully deploid the real cost of operation could be different, probably less than the estimation), which makes the solution economically sustainable for a small or medium-sized clinic.
+The estimated initial investment for the project includes web development and UI/UX design, domain registration, hosting services, and basic maintenance and deployment tools. The estimated annual operational cost for hosting and domain services is approximately between 180.000 COP and 240,000 COP (This value is an estimation, in the practice when the app will be fully deploid the real cost of operation could be different, probably less than the estimation), which makes the solution economically sustainable for a small or medium-sized clinic.
 
 The project requires frontend web developers, a UI/UX designer, and basic technical support for deployment and maintenance. Since the project focuses only on website development and not on the clinic’s internal operations, the required team and operational complexity remain relatively small.
 
