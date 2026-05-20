@@ -307,6 +307,9 @@ To access the user manual, please open the following link in your browser:
 
 This page provides a step-by-step guide on how to use the application, including its main features and functionalities.
 
+<img width="734" height="869" alt="image" src="https://github.com/user-attachments/assets/c4f5ad8e-c9d9-4e87-aab9-bc7adb7a9add" />
+
+
 # CODE DEVELOPMENT – SPRINT 3
 
 The user stories proposed for Sprint 3 were successfully implemented within the MVP. The application includes the main sections of the website, functional navigation, content in Spanish and English, responsive design, custom styles, visual animations, and public deployment on Vercel.
