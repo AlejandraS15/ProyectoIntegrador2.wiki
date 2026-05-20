@@ -299,7 +299,7 @@ The average SUS score of **86/100** places the site in the **"Excellent"** categ
 # User Manual
 To access the user manual, please open the following link in your browser:
 
-[User Manual](http://localhost:3000/manual.html)
+[User Manual](https://dental-expertos.vercel.app/manual.html)
 
 This page provides a step-by-step guide on how to use the application, including its main features and functionalities.
 
