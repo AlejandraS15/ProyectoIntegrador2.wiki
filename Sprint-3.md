@@ -3,20 +3,24 @@
 
 ## Analysis
 
-The project is technically and operationally feasible because the development of an informational website does not require complex infrastructure or high implementation costs. The proposed solution uses accessible and widely adopted web technologies, allowing the creation of a modern, responsive, and easy-to-maintain platform.
+The proposed project is feasible from a technical, operational, and financial perspective. The development of an informational website for the dental clinic requires accessible technologies such as HTML, CSS, JavaScript, React, and hosting services, all of which are widely available and cost-effective.
 
-From an operational perspective, the website will help the dental clinic improve its digital presence and facilitate access to information about its services for patients. Additionally, the implementation of both Spanish and English versions expands the clinic’s accessibility to a wider range of users.
+The estimated initial investment for the project includes web development and UI/UX design, domain registration, hosting services, and basic maintenance and deployment tools. The estimated annual operational cost for hosting and domain services is approximately 240,000 COP (This value is an estimation, in the practice when the app will be fully deploid the real cost of operation could be different, probably less than the estimation), which makes the solution economically sustainable for a small or medium-sized clinic.
 
-The financial analysis shows that development and maintenance costs are relatively low, especially because the project focuses exclusively on the creation and management of the website, without involving the clinic’s internal processes. The main expenses correspond to development, domain registration, and hosting services, which are sustainable for a project of this scope.
+The project requires frontend web developers, a UI/UX designer, and basic technical support for deployment and maintenance. Since the project focuses only on website development and not on the clinic’s internal operations, the required team and operational complexity remain relatively small.
+
+The implementation requires a web hosting service, a registered domain, frontend development technologies, Git/GitHub for version control, and Vercel for deployment and CI/CD integration. These technologies are lightweight, scalable, and appropriate for a responsive informational website.
+
+The estimated development time is approximately 2 to 3 sprints for design, implementation, testing, and deployment. This timeline is realistic considering the scope of the project and the functionalities included.
 
 
 ## Conclusion
 
-The proposal to develop a website for the dental clinic represents a viable and beneficial solution, as it improves the business’s digital presence and facilitates user interaction with the information and services offered.
+Based on the technical, operational, and financial analysis, the project is considered viable and sustainable. The required investment is moderate, the technologies are accessible, and the operational costs are low compared to the benefits provided.
 
-The feasibility and cost-benefit analysis demonstrates that the required investment is moderate compared to the expected benefits, such as an improved user experience, greater accessibility, and modernization of the clinic’s image.
+The website will improve the clinic’s digital presence, provide easier access to information for patients, and offer a modern bilingual interface that enhances user experience. Additionally, the use of scalable technologies allows future improvements and integrations if needed.
 
-the project meets the necessary conditions for implementation and maintenance, making it a sustainable solution aligned with the client’s needs.
+Therefore, the project satisfies the feasibility requirements and represents a practical and beneficial solution for the client.
 
 
 
